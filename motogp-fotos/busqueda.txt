@@ -1,0 +1,12 @@
+marquez|Marc Márquez Ducati 2025 MotoGP
+marquez26|Marc Marquez 2026 Grand Prix
+martin|Jorge Martín Aprilia 2026
+quartararo|Fabio Quartararo 2025 MotoGP
+salida|MotoGP race start 2025
+valencia|Circuit Ricardo Tormo MotoGP
+ducati|Ducati Desmosedici GP25
+aprilia|Aprilia RS-GP 2025
+pirelli|Pirelli tyres motorcycle
+mugello|Mugello MotoGP 2025
+stoner|Casey Stoner Ducati 2007 MotoGP
+motor|MotoGP engine
