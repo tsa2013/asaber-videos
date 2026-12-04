@@ -70,4 +70,4 @@ jobs:
           find art -name '*.mp4' -exec cp {} render-consejos/out/ \;
           ls -la render-consejos/out
           git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
-          git add render-consejos/out && git commit -m "Render 3D Consejos (trozos)" && git push || echo "nada nuevo"
+          git add render-consejos/out && git commit -m "Render 3D Consejos (trozos)" && (git pull --rebase -q origin "$GITHUB_REF_NAME" && git push) || echo "nada nuevo"

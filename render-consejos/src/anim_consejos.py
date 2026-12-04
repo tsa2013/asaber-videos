@@ -48,6 +48,39 @@ def glowmat(color, fuerza, alpha, nombre):
     nt.links.new(tr.outputs[0], mx.inputs[1]); nt.links.new(e.outputs[0], mx.inputs[2]); nt.links.new(mx.outputs[0], o.inputs['Surface'])
     return m
 
+FLAMAP = []   # nodos Mapping de las llamas: se desplazan cada fotograma para que la turbulencia "corra"
+def fuego_mat(color, fuerza, alpha, nombre, borde=1.6, ruido=0.6):
+    """Gas incandescente: opaco en el centro y transparente en los bordes (Layer Weight), con turbulencia de ruido."""
+    m = bpy.data.materials.new(nombre); m.use_nodes = True; nt = m.node_tree; L = nt.links.new
+    for n in list(nt.nodes): nt.nodes.remove(n)
+    o = nt.nodes.new('ShaderNodeOutputMaterial'); e = nt.nodes.new('ShaderNodeEmission'); tr = nt.nodes.new('ShaderNodeBsdfTransparent')
+    mx = nt.nodes.new('ShaderNodeMixShader')
+    lw = nt.nodes.new('ShaderNodeLayerWeight'); lw.inputs['Blend'].default_value = 0.5
+    inv = nt.nodes.new('ShaderNodeMath'); inv.operation = 'SUBTRACT'; inv.inputs[0].default_value = 1.0; L(lw.outputs['Facing'], inv.inputs[1])
+    pw = nt.nodes.new('ShaderNodeMath'); pw.operation = 'POWER'; pw.inputs[1].default_value = borde; L(inv.outputs[0], pw.inputs[0])
+    tc = nt.nodes.new('ShaderNodeTexCoord'); mp = nt.nodes.new('ShaderNodeMapping'); L(tc.outputs['Object'], mp.inputs['Vector'])
+    mp.inputs['Scale'].default_value = (2.5, 2.5, 0.9); FLAMAP.append(mp)
+    nz = nt.nodes.new('ShaderNodeTexNoise'); nz.inputs['Scale'].default_value = 2.2; nz.inputs['Detail'].default_value = 4; L(mp.outputs[0], nz.inputs['Vector'])
+    rm = nt.nodes.new('ShaderNodeMapRange'); rm.inputs['From Min'].default_value = 0.3; rm.inputs['From Max'].default_value = 0.7
+    rm.inputs['To Min'].default_value = 1 - ruido; rm.inputs['To Max'].default_value = 1.0; L(nz.outputs['Fac'], rm.inputs['Value'])
+    fa = nt.nodes.new('ShaderNodeMath'); fa.operation = 'MULTIPLY'; L(pw.outputs[0], fa.inputs[0]); L(rm.outputs[0], fa.inputs[1])
+    fb = nt.nodes.new('ShaderNodeMath'); fb.operation = 'MULTIPLY'; fb.inputs[1].default_value = alpha; L(fa.outputs[0], fb.inputs[0])
+    st = nt.nodes.new('ShaderNodeMath'); st.operation = 'MULTIPLY'; st.inputs[1].default_value = fuerza; L(rm.outputs[0], st.inputs[0])
+    e.inputs['Color'].default_value = hexc(color); L(st.outputs[0], e.inputs['Strength'])
+    L(fb.outputs[0], mx.inputs['Fac']); L(tr.outputs[0], mx.inputs[1]); L(e.outputs[0], mx.inputs[2]); L(mx.outputs[0], o.inputs['Surface'])
+    return m
+
+def pluma(r, L, m, nombre):
+    """Llama alargada: elipsoide suave que empieza en la tobera (z=0) y se afila hacia -Z."""
+    bpy.ops.mesh.primitive_uv_sphere_add(radius=1, location=(0, 0, 0), segments=48, ring_count=32)
+    o = bpy.context.object; o.name = nombre; o.data.materials.append(m); bpy.ops.object.shade_smooth()
+    me = o.data
+    for v in me.vertices:   # forma de gota: ancho en la boca, punta al final
+        z = v.co.z; k = (1 - z) / 2           # 0 en la boca (z=1), 1 en la punta (z=-1)
+        v.co.x *= 1 + 0.25 * (1 - k); v.co.y *= 1 + 0.25 * (1 - k)
+    o.scale = (r, r, L / 2); o.location = (0, 0, -L / 2 + 0.15)
+    return o
+
 # ------------------------------------------------------------------ muñeco articulado
 PIEL, PIEL_T = '#F2C29B', '#3A2E2A'
 class Muneco:
@@ -144,14 +177,11 @@ def motor2(loc, rot, esc=0.95):
     g = BC.motor((0, 0, 0), esc=1.0)
     raiz = empty('motor_raiz', (0, 0, 0)); g.parent = raiz
     llama = empty('llama', (0, 0, 0.02), raiz)   # boca de la tobera: z=0 local; la llama crece hacia -Z
-    capas = [cil(0.62, 1.0, (0, 0, -0.5), glowmat('#FFB347', 8, 0.55, 'l_ext'), r2=0.6, v=40, tapa=False),
-             cil(0.55, 1.0, (0, 0, -0.5), glowmat('#FF5FCB', 14, 0.85, 'l_med'), r2=0.42, v=40, tapa=False),
-             cil(0.34, 1.0, (0, 0, -0.5), luzmat('#FFFFFF', 30, 'l_nuc'), r2=0.16, v=32)]
-    # las tres capas se escalan en Z por separado: longitudes relativas
-    largos = (3.2, 2.4, 1.2)
-    for c, L in zip(capas, largos):
-        c.scale = (1, 1, L); c.location = (0, 0, -L / 2); c.parent = llama
-    diam = [esfera(0.16, (0, 0, -0.35 - 0.42 * k), luzmat('#FFFFFF', 40, f'diam{k}'), esc=(1, 1, 1.8)) for k in range(4)]
+    capas = [pluma(0.62, 3.6, fuego_mat('#FF9A3C', 6, 0.75, 'l_ext', borde=2.2, ruido=0.7), 'l_ext'),
+             pluma(0.48, 2.9, fuego_mat('#FF4FD8', 12, 0.9, 'l_med', borde=1.4, ruido=0.5), 'l_med'),
+             pluma(0.30, 1.6, fuego_mat('#FFE9B0', 18, 1.0, 'l_nuc', borde=0.8, ruido=0.25), 'l_nuc')]
+    for c in capas: c.parent = llama
+    diam = [esfera(0.2, (0, 0, -0.55 - 0.5 * k), fuego_mat('#FFF6E8', 15, 0.9, f'diam{k}', borde=1.2, ruido=0.2), esc=(1, 1, 1.6)) for k in range(4)]
     for d in diam: d.parent = llama
     bpy.ops.object.light_add(type='POINT', location=(0, 0, -1.2)); luz = bpy.context.object
     luz.data.color = (1, 0.55, 0.75); luz.data.shadow_soft_size = 0.8; luz.parent = llama
@@ -248,6 +278,7 @@ def plano_k_fuego():
         g = eout(t / 0.25); fl = 1 + 0.07 * math.sin(t * 71) + 0.05 * math.sin(t * 113)
         ll.scale = (fl * (0.9 + 0.1 * g), fl * (0.9 + 0.1 * g), max(0.001, g * (1 + 0.08 * math.sin(t * 37))))
         luz.data.energy = 1500 * g * fl
+        for mp in FLAMAP: mp.inputs['Location'].default_value = (0.3 * math.sin(t * 7), 0, t * 9)
         kt = clamp((t - 0.35) / 1.2)
         tos.location = (0.3 - 6 * kt, 2.65 - 1.5 * kt, 1.12 + 3 * kt - 4 * kt * kt); tos.rotation_euler = (kt * 9, kt * 5, kt * 3)
         # muñeco: se echa hacia atrás, brazos arriba agitándose, la gorra sale volando
