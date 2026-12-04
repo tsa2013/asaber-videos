@@ -1,7 +1,7 @@
 name: Buscar y descargar fotos de Wikimedia Commons
 # La nube de Claude no llega a Wikimedia. Dos modos:
 #  - <carpeta>/busqueda.txt: "etiqueta|texto a buscar" -> descarga los 6 primeros resultados con licencia libre a <carpeta>/cand/ (640 px) + cand.json
-#  - <carpeta>/lista.txt: "clave|nombre del archivo en Commons" -> <clave>.jpg (1920 px) + meta.json (autor y licencia)
+#  - <carpeta>/lista.txt: "clave|nombre del archivo en Commons[|ancho]" -> <clave>.jpg (1920 px o el ancho pedido) + meta.json (autor y licencia)
 on:
   push:
     branches: [claude/project-thread-qia6cm]
@@ -35,9 +35,9 @@ jobs:
           for L in *-fotos/lista.txt; do
             [ -f "$L" ] || continue
             D=$(dirname "$L"); echo "{" > "$D/meta.json"; first=1
-            while IFS='|' read -r k f; do
+            while IFS='|' read -r k f w; do
               [ -z "$k" ] && continue
-              j=$(curl -sG -A "$UA" "https://commons.wikimedia.org/w/api.php" --data-urlencode "action=query" --data-urlencode "format=json" --data-urlencode "titles=File:$f" --data-urlencode "prop=imageinfo" --data-urlencode "iiprop=url|extmetadata" --data-urlencode "iiurlwidth=1920" --data-urlencode "iiextmetadatafilter=LicenseShortName|Artist|LicenseUrl")
+              j=$(curl -sG -A "$UA" "https://commons.wikimedia.org/w/api.php" --data-urlencode "action=query" --data-urlencode "format=json" --data-urlencode "titles=File:$f" --data-urlencode "prop=imageinfo" --data-urlencode "iiprop=url|extmetadata" --data-urlencode "iiurlwidth=${w:-1920}" --data-urlencode "iiextmetadatafilter=LicenseShortName|Artist|LicenseUrl")
               u=$(echo "$j" | jq -r '.query.pages[].imageinfo[0].thumburl')
               curl -sL -A "$UA" -o "$D/$k.jpg" "$u"; sleep 1
               m=$(echo "$j" | jq -c '.query.pages[] | {file: .title, url: .imageinfo[0].descriptionurl, lic: .imageinfo[0].extmetadata.LicenseShortName.value, licurl: .imageinfo[0].extmetadata.LicenseUrl.value, autor: ((.imageinfo[0].extmetadata.Artist.value // "") | gsub("<[^>]+>"; "") | gsub("^\\s+|\\s+$"; ""))}')

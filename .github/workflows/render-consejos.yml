@@ -1,0 +1,73 @@
+name: Render 3D de los Shorts "Consejos que nadie pidió"
+# Renderiza en paralelo (Blender como módulo de Python, Cycles en CPU) los planos animados 1080x1920.
+# render-consejos/trabajo.txt: una línea por trozo "plano|duración_s|fotogramaA-fotogramaB".
+# Cada trozo se codifica en un mp4 casi sin pérdida; el último paso los sube todos juntos a render-consejos/out/.
+on:
+  push:
+    branches: [claude/project-thread-qia6cm]
+    paths: ['render-consejos/trabajo.txt']
+permissions:
+  contents: write
+concurrency:
+  group: render-consejos
+  cancel-in-progress: true
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      m: ${{ steps.m.outputs.m }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: m
+        run: echo "m=$(grep -v '^\s*$' render-consejos/trabajo.txt | jq -R -s -c 'split("\n") | map(select(length > 0))')" >> "$GITHUB_OUTPUT"
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        t: ${{ fromJson(needs.plan.outputs.m) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: render-consejos/src
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Dependencias
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-inter ffmpeg libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libxkbcommon0 libsm6 libegl1 > /dev/null
+          pip install -q bpy==5.3.0
+      - name: Render
+        run: |
+          IFS='|' read -r P D F <<< "${{ matrix.t }}"
+          mkdir -p fr
+          python render-consejos/src/anim_consejos.py "$PWD/fr/" "$P" "$D" --frames "$F" --samples 12 --pct 100 2>&1 | grep -E 'fotograma|Error|Traceback' || true
+          A=${F%-*}
+          N=$(ls fr/*.png | wc -l); echo "fotogramas: $N"; test "$N" -gt 0
+          ffmpeg -loglevel error -framerate 30 -start_number "$A" -i "fr/${P}_%04d.png" -c:v libx264 -crf 8 -preset slow -pix_fmt yuv444p "${P}__${A}.mp4"
+          echo "NOM=${P}__${A}" >> "$GITHUB_ENV"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ env.NOM }}
+          path: ${{ env.NOM }}.mp4
+          retention-days: 3
+  juntar:
+    needs: render
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: art
+      - name: Guardar
+        run: |
+          mkdir -p render-consejos/out
+          find art -name '*.mp4' -exec cp {} render-consejos/out/ \;
+          ls -la render-consejos/out
+          git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
+          git add render-consejos/out && git commit -m "Render 3D Consejos (trozos)" && git push || echo "nada nuevo"
