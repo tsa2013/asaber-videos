@@ -38,7 +38,7 @@ GRAPH = f"https://graph.facebook.com/{API}"
 RUPLOAD_IG = f"https://rupload.facebook.com/ig-api-upload/{API}"
 RUPLOAD_FB = f"https://rupload.facebook.com/video-upload/{API}"
 MADRID = dt.timezone(dt.timedelta(hours=1))  # invierno; para fechas de la cola se usa el offset del ISO
-COLA_DEF = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "publicar", "cola-meta.json")
+COLA_DEF = os.path.join(os.path.dirname(os.path.abspath(__file__)), "cola-meta.json")
 
 
 class MetaError(RuntimeError):
@@ -182,12 +182,23 @@ def fb_reel(video, texto, titulo=None, programar=None):
 
 
 # ---------------------------------------------------------------- cola
+def descargar(url):
+    import tempfile
+    fd, tmp = tempfile.mkstemp(suffix=".mp4")
+    with requests.get(url, stream=True, timeout=300) as r, os.fdopen(fd, "wb") as f:
+        r.raise_for_status()
+        for chunk in r.iter_content(1 << 20):
+            f.write(chunk)
+    return tmp
+
+
 def cola(args):
     """Publica las entradas de la cola cuya hora ya ha llegado y no están hechas.
 
     Formato de cola-meta.json: lista de objetos
       {"cuando": "2026-12-08T06:00:00+01:00", "red": "instagram"|"facebook",
-       "video": "videos/es-alert/es_alert_s1.mp4" (relativo a /mnt/project-files),
+       "video": "ruta/relativa.mp4" (relativa a la carpeta padre de la cola)
+          o "video_url": "https://..." (se descarga a un temporal),
        "texto_archivo": "videos/es-alert/desc_ig_s1.txt" | "texto": "...",
        "portada_url": opcional, "titulo": opcional, "hecho": null}
     Facebook se puede programar en el momento con fb-reel --programar; aquí solo se usa
@@ -202,9 +213,13 @@ def cola(args):
     for it in items:
         if it.get("hecho") or dt.datetime.fromisoformat(it["cuando"]) > ahora:
             continue
-        video = os.path.join(base, it["video"])
         texto = it.get("texto") or open(os.path.join(base, it["texto_archivo"]), encoding="utf-8").read().strip()
+        nombre = it.get("video") or it.get("video_url")
         try:
+            if it.get("video_url"):
+                video = descargar(it["video_url"])
+            else:
+                video = os.path.join(base, it["video"])
             if it["red"] == "instagram":
                 res = ig_reel(video, texto, it.get("portada_url"), it.get("portada_seg"))
             else:
@@ -212,10 +227,10 @@ def cola(args):
             it["hecho"] = {"cuando": dt.datetime.now(dt.timezone.utc).isoformat(), **res}
             it.pop("error", None)
             hechos += 1
-            print("OK", it["red"], it["video"], res.get("url"))
-        except MetaError as e:
+            print("OK", it["red"], nombre, res.get("url"))
+        except (MetaError, requests.RequestException, OSError) as e:
             it["error"] = str(e)
-            print("ERROR", it["red"], it["video"], e)
+            print("ERROR", it["red"], nombre, e)
     tmp = path + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:
         json.dump(items, f, ensure_ascii=False, indent=2)
