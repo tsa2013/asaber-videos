@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A Saber · Vídeos completos</title>
+<meta name="description" content="El vídeo completo de cada Short y Reel de A Saber, el canal que explica cómo funcionan las cosas.">
+<meta property="og:title" content="A Saber · Vídeos completos">
+<meta property="og:description" content="¿Viste un Short o un Reel? Aquí tienes su vídeo completo.">
+<meta property="og:image" content="https://tsa2013.github.io/asaber-videos/videos/logo.png">
+<meta name="theme-color" content="#2340FF">
+<link rel="icon" href="logo.png">
+<style>
+  :root { --azul:#2340FF; --amarillo:#FFD23F; --tinta:#10153a; --gris:#5b6178; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--azul); color:var(--tinta); line-height:1.4; }
+  header { text-align:center; color:#fff; padding:22px 16px 16px; }
+  header img { width:60px; height:60px; border-radius:16px; }
+  header h1 { margin:6px 0 4px; font-size:1.4rem; }
+  header p { margin:0 auto; max-width:440px; opacity:.92; }
+  .redes { display:flex; gap:10px; justify-content:center; margin-top:12px; flex-wrap:wrap; }
+  .redes a { background:rgba(255,255,255,.14); color:#fff; text-decoration:none; padding:8px 16px; border-radius:999px; font-weight:600; font-size:.92rem; }
+  main { max-width:560px; margin:0 auto; padding:0 14px 32px; }
+  .buscar { width:100%; padding:13px 16px; border-radius:14px; border:0; font-size:1rem; margin-bottom:16px; }
+  .tema { background:#fff; border-radius:18px; overflow:hidden; margin-bottom:16px; box-shadow:0 6px 18px rgba(0,0,0,.14); }
+  .tema .mini { display:block; position:relative; aspect-ratio:16/9; background:#dfe3ff center/cover no-repeat; }
+  .tema .mini span { position:absolute; right:10px; bottom:10px; background:rgba(0,0,0,.78); color:#fff; font-size:.8rem; padding:2px 7px; border-radius:6px; font-weight:600; }
+  .tema .nuevo { position:absolute; left:10px; top:10px; background:var(--amarillo); color:var(--tinta); font-size:.75rem; font-weight:800; padding:3px 9px; border-radius:999px; text-transform:uppercase; letter-spacing:.03em; }
+  .cuerpo { padding:14px 16px 16px; }
+  .etiqueta { color:var(--azul); font-weight:800; font-size:.78rem; text-transform:uppercase; letter-spacing:.05em; }
+  .tema h2 { font-size:1.08rem; margin:4px 0 12px; }
+  .ver { display:block; text-align:center; background:var(--amarillo); color:var(--tinta); text-decoration:none; font-weight:800; padding:12px; border-radius:12px; }
+  .shorts { margin-top:14px; border-top:1px solid #e6e8f2; padding-top:10px; }
+  .shorts p { margin:0 0 6px; color:var(--gris); font-size:.85rem; }
+  .shorts a { display:block; color:var(--tinta); text-decoration:none; font-size:.92rem; padding:6px 0 6px 18px; position:relative; }
+  .shorts a::before { content:"▶"; position:absolute; left:0; color:var(--azul); font-size:.7rem; top:9px; }
+  .vacio { color:#fff; text-align:center; display:none; }
+  footer { text-align:center; color:rgba(255,255,255,.78); font-size:.8rem; padding:0 16px 28px; }
+  footer a { color:inherit; }
+</style>
+</head>
+<body>
+<header>
+  <img src="logo.png" alt="A Saber">
+  <h1>A Saber · Explicado fácil</h1>
+  <p>¿Viste un Short o un Reel nuestro? Aquí tienes su vídeo completo. Lo más nuevo, arriba.</p>
+  <div class="redes">
+    <a href="https://www.youtube.com/@asaber.explicado?sub_confirmation=1">▶ Suscríbete en YouTube</a>
+    <a href="https://www.instagram.com/asaberexplicadofacil">Instagram</a>
+  </div>
+</header>
+<main>
+  <input class="buscar" type="search" placeholder="Busca un tema: apagón, Tesla, Marte…" aria-label="Buscar un tema">
+  <div id="lista"></div>
+  <p class="vacio" id="vacio">No hay ningún vídeo con esa palabra.</p>
+</main>
+<footer>
+  A Saber · <a href="../privacidad.html">Privacidad</a> · <a href="../condiciones.html">Condiciones</a>
+</footer>
+<script>
+const DATOS = /*DATOS*/[];
+const ahora = Date.now();
+const yaSalio = v => Date.parse(v.p) <= ahora;
+const url = id => "https://www.youtube.com/watch?v=" + id;
+const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const temas = DATOS.filter(yaSalio).sort((a, b) => Date.parse(b.p) - Date.parse(a.p));
+const lista = document.getElementById("lista");
+temas.forEach((t, i) => {
+  const shorts = t.shorts.filter(yaSalio);
+  const el = document.createElement("article");
+  el.className = "tema";
+  el.dataset.busca = (t.tema + " " + t.t + " " + shorts.map(s => s.t).join(" ")).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+  const nuevo = i === 0 && ahora - Date.parse(t.p) < 7 * 864e5 ? '<em class="nuevo">Nuevo</em>' : "";
+  el.innerHTML =
+    `<a class="mini" href="${url(t.id)}" style="background-image:url(https://i.ytimg.com/vi/${t.id}/hqdefault.jpg)">${nuevo}<span>${t.d}</span></a>` +
+    `<div class="cuerpo"><div class="etiqueta">${esc(t.tema)}</div><h2>${esc(t.t)}</h2>` +
+    `<a class="ver" href="${url(t.id)}">Ver el vídeo completo (${t.d})</a>` +
+    (shorts.length ? `<div class="shorts"><p>¿Viste alguno de estos? Su vídeo completo es el de arriba:</p>` +
+      shorts.map(s => `<a href="${url(t.id)}">${esc(s.t)}</a>`).join("") + `</div>` : "") +
+    `</div>`;
+  lista.appendChild(el);
+});
+document.querySelector(".buscar").addEventListener("input", e => {
+  const q = e.target.value.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").trim();
+  let n = 0;
+  lista.querySelectorAll(".tema").forEach(el => { const v = !q || el.dataset.busca.includes(q); el.style.display = v ? "" : "none"; n += v; });
+  document.getElementById("vacio").style.display = n ? "none" : "block";
+});
+</script>
+</body>
+</html>
