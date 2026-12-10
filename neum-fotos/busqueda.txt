@@ -1,0 +1,14 @@
+a3|Audi A3 Sportback 2024
+a3e|Audi A3 Sportback TFSI e
+a3e2|Audi A3 40 TFSI e
+etiqueta|EU tyre label
+ornl|Oak Ridge National Laboratory aerial
+motor|Audi TFSI engine bay
+placa|tire placard door
+espuma|tyre noise foam
+contisilent|ContiSilent
+lateral|tyre sidewall markings
+pirelli|Pirelli P Zero Elect
+tesla|Tesla Model 3 wheel
+bateria|electric car battery pack
+silice|precipitated silica
