@@ -1,0 +1,36 @@
+name: Render neumáticos (Blender Cycles, máxima calidad)
+on:
+  push:
+    branches: [claude/project-thread-54s2vd]
+    paths: ['render-neum/modelo_neumatico.py', '.github/workflows/render-neum.yml']
+  workflow_dispatch:
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        include: [{"shot": "hero", "fmt": "H", "a": 1, "b": 90}, {"shot": "hero", "fmt": "H", "a": 91, "b": 180}, {"shot": "hero", "fmt": "H", "a": 181, "b": 270}, {"shot": "hero", "fmt": "H", "a": 271, "b": 360}, {"shot": "lateral", "fmt": "H", "a": 1, "b": 90}, {"shot": "lateral", "fmt": "H", "a": 91, "b": 180}, {"shot": "lateral", "fmt": "H", "a": 181, "b": 270}, {"shot": "lateral", "fmt": "H", "a": 271, "b": 360}, {"shot": "corte", "fmt": "H", "a": 1, "b": 78}, {"shot": "corte", "fmt": "H", "a": 79, "b": 156}, {"shot": "corte", "fmt": "H", "a": 157, "b": 234}, {"shot": "corte", "fmt": "H", "a": 235, "b": 312}, {"shot": "corte", "fmt": "H", "a": 313, "b": 390}, {"shot": "cavidad", "fmt": "H", "a": 1, "b": 90}, {"shot": "cavidad", "fmt": "H", "a": 91, "b": 180}, {"shot": "cavidad", "fmt": "H", "a": 181, "b": 270}, {"shot": "cavidad", "fmt": "H", "a": 271, "b": 360}, {"shot": "calor", "fmt": "H", "a": 1, "b": 84}, {"shot": "calor", "fmt": "H", "a": 85, "b": 168}, {"shot": "calor", "fmt": "H", "a": 169, "b": 252}, {"shot": "calor", "fmt": "H", "a": 253, "b": 336}, {"shot": "calor", "fmt": "H", "a": 337, "b": 420}, {"shot": "arranque", "fmt": "H", "a": 1, "b": 90}, {"shot": "arranque", "fmt": "H", "a": 91, "b": 180}, {"shot": "hero", "fmt": "V", "a": 1, "b": 90}, {"shot": "hero", "fmt": "V", "a": 91, "b": 180}, {"shot": "hero", "fmt": "V", "a": 181, "b": 270}, {"shot": "lateral", "fmt": "V", "a": 1, "b": 90}, {"shot": "lateral", "fmt": "V", "a": 91, "b": 180}, {"shot": "lateral", "fmt": "V", "a": 181, "b": 270}, {"shot": "lateral", "fmt": "V", "a": 271, "b": 360}, {"shot": "calor", "fmt": "V", "a": 1, "b": 84}, {"shot": "calor", "fmt": "V", "a": 85, "b": 168}, {"shot": "calor", "fmt": "V", "a": 169, "b": 252}, {"shot": "calor", "fmt": "V", "a": 253, "b": 336}, {"shot": "calor", "fmt": "V", "a": 337, "b": 420}, {"shot": "cavidad", "fmt": "V", "a": 1, "b": 90}, {"shot": "cavidad", "fmt": "V", "a": 91, "b": 180}, {"shot": "cavidad", "fmt": "V", "a": 181, "b": 270}, {"shot": "cavidad", "fmt": "V", "a": 271, "b": 360}]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Instalar Blender (bpy)
+        run: pip install -q bpy numpy pillow
+      - name: Renderizar ${{ matrix.shot }} ${{ matrix.fmt }} ${{ matrix.a }}-${{ matrix.b }}
+        env:
+          TEX_DIR: ${{ github.workspace }}/render-neum/tex/
+          FONT_DIR: ${{ github.workspace }}/render-neum/fonts/
+        run: |
+          mkdir -p out
+          python render-neum/modelo_neumatico.py out --shot ${{ matrix.shot }} --fmt ${{ matrix.fmt }} --frames ${{ matrix.a }}-${{ matrix.b }} --samples 32 2>&1 | grep -E "^frame|Error|Traceback" || true
+          ls out/${{ matrix.shot }}_${{ matrix.fmt }} | wc -l
+      - uses: actions/upload-artifact@v4
+        with:
+          name: neum-${{ matrix.shot }}-${{ matrix.fmt }}-${{ matrix.a }}
+          path: out/${{ matrix.shot }}_${{ matrix.fmt }}/*.png
+          retention-days: 7
+          compression-level: 0
