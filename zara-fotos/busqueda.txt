@@ -1,12 +1,12 @@
-zara_tienda|Zara store facade
-zara_coruna|Zara Juan Flórez Coruña
-zara_granvia|Zara Gran Vía Madrid
-zara_interior|Zara store interior
-inditex_sede|Inditex Arteixo
-inditex_log|Inditex centro logístico
-rfid_etiqueta|RFID tag UHF antenna
-rfid_lector|RFID handheld reader
-rfid_ropa|RFID label clothing
-alarma_ropa|security tag clothing anti-theft
-cod_barras|barcode scanner retail
-camion_inditex|Inditex truck
+rfid_inlay|RFID inlay UHF
+rfid_label|RFID label
+rfid_tag2|RFID tag
+eas_tag|EAS hard tag
+sensormatic|Sensormatic
+lector_mano|handheld RFID reader
+zebra_lector|Zebra RFID
+escaner|handheld barcode scanner
+plaza_zgz|Plataforma Europa Inditex Zaragoza
+camion_zara|Zara camión
+almacen_tienda|stockroom clothing
+perchas|clothes rack hangers store
