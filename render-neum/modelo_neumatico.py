@@ -56,7 +56,12 @@ def malla(nombre, V, F, uv=None, smooth=True, sharp=None):
     me.polygons.add(len(F)); me.polygons.foreach_set('loop_start', np.arange(0, F.size, k, dtype=np.int32))
     me.update(calc_edges=True)
     if uv is not None:
-        lay = me.uv_layers.new(name='UVMap'); lay.data.foreach_set('uv', np.asarray(uv, np.float32)[F.ravel()].ravel())
+        LU = np.asarray(uv, np.float32)[F].copy()          # (m,k,2) UV por esquina
+        # costura de las piezas cerradas: la última cara va de u≈1 a u=0 y comprimía toda la textura
+        # en una franja (raya oscura en el flanco). Se pasa a u+1 (la imagen se repite).
+        u = LU[:, :, 0]; salto = (u.max(1) - u.min(1)) > 0.5
+        u[salto] = np.where(u[salto] < 0.5, u[salto] + 1.0, u[salto])
+        lay = me.uv_layers.new(name='UVMap'); lay.data.foreach_set('uv', LU.ravel())
     me.polygons.foreach_set('use_smooth', np.full(len(F), smooth))
     me.validate(clean_customdata=False)
     ob = bpy.data.objects.new(nombre, me); sc.collection.objects.link(ob)
@@ -300,7 +305,7 @@ TH0, TH1 = (math.radians(58), math.radians(58 + 360 - 95)) if CORTE else (0.0, 2
 
 def neumatico(nth=3600):
     cerr = not CORTE
-    th = np.linspace(TH0, TH1, nth, endpoint=cerr)
+    th = np.linspace(TH0, TH1, nth, endpoint=not cerr)   # cerrada: sin repetir 0 y 2pi (cara degenerada = raya)
     TH, J = np.meshgrid(th, np.arange(NP), indexing='ij')
     x = PERF[J, 0]; r = PERF[J, 1]
     banda = (np.abs(x) < 0.125) & (r > RO - 0.02)
