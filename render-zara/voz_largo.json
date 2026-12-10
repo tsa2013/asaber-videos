@@ -1,0 +1,330 @@
+{
+ "dur": 248.70104166666667,
+ "planos": [
+  {
+   "t": "Si entras en un Zara un martes y vuelves el viernes, la tienda ya *no es la misma*.",
+   "a": 0.25,
+   "b": 4.026
+  },
+  {
+   "t": "Zara no espera a la temporada: recibe ropa nueva *dos veces por semana*.",
+   "a": 4.286,
+   "b": 7.884
+  },
+  {
+   "t": "Hoy vemos cómo lo hace, qué pasa en la *trastienda*,",
+   "a": 8.144,
+   "b": 10.579
+  },
+  {
+   "t": "cómo cuentan la ropa *sin tocarla*,",
+   "a": 10.679,
+   "b": 12.25
+  },
+  {
+   "t": "y qué trucos usan las tiendas de ropa para que compres *más*.",
+   "a": 12.35,
+   "b": 15.126
+  },
+  {
+   "t": "La moda de siempre funcionaba con *dos temporadas* al año:",
+   "a": 15.386,
+   "b": 17.986
+  },
+  {
+   "t": "primavera-verano y *otoño-invierno*.",
+   "a": 18.086,
+   "b": 19.734
+  },
+  {
+   "t": "Se diseñaba con muchos meses de antelación y se fabricaba todo *de golpe*.",
+   "a": 19.994,
+   "b": 23.305
+  },
+  {
+   "t": "Zara hace lo contrario: va sacando prendas nuevas *poco a poco*, todo el año.",
+   "a": 23.565,
+   "b": 27.59
+  },
+  {
+   "t": "Sus tiendas reciben camiones *dos veces por semana*.",
+   "a": 27.85,
+   "b": 30.424
+  },
+  {
+   "t": "En dos mil veintitrés probó a llevarlos *cuatro veces* en algunas tiendas de Madrid.",
+   "a": 30.684,
+   "b": 34.237
+  },
+  {
+   "t": "En Inditex, la empresa de Zara, trabajan más de *setecientos diseñadores*.",
+   "a": 34.497,
+   "b": 38.365
+  },
+  {
+   "t": "Una prenda nueva puede pasar del boceto a la tienda en *menos de tres semanas*.",
+   "a": 38.625,
+   "b": 42.14
+  },
+  {
+   "t": "¿Cómo? Porque mucha ropa se fabrica *cerca*: en España, Portugal, Marruecos y Turquía.",
+   "a": 42.4,
+   "b": 47.99
+  },
+  {
+   "t": "Y porque se fabrica *poca*: de algunos modelos se lanzan como mucho *doce mil* unidades.",
+   "a": 48.25,
+   "b": 52.468
+  },
+  {
+   "t": "Si se vende bien, se repone en unas tres semanas. Si no, se deja de *hacer*.",
+   "a": 52.728,
+   "b": 57.793
+  },
+  {
+   "t": "Por eso pasa algo que seguro conoces: ves algo que te gusta, piensas \"ya vendré\"…",
+   "a": 58.053,
+   "b": 62.164
+  },
+  {
+   "t": "y cuando vuelves, *ya no está*.",
+   "a": 62.614,
+   "b": 64.273
+  },
+  {
+   "t": "Detrás de cada tienda hay un *almacén*. Es lo que nunca ves.",
+   "a": 64.534,
+   "b": 68.323
+  },
+  {
+   "t": "Los camiones salen de los centros logísticos de Inditex en España y llegan a las *tiendas*.",
+   "a": 68.583,
+   "b": 72.551
+  },
+  {
+   "t": "Las prendas llegan colgadas o en cajas, y los dependientes las pasan a la *sala*.",
+   "a": 72.811,
+   "b": 76.618
+  },
+  {
+   "t": "Cuando alguien compra una camiseta, la caja no solo cobra: avisa de que hay que *reponerla*.",
+   "a": 76.878,
+   "b": 81.346
+  },
+  {
+   "t": "Y desde dos mil veinticinco, en algunas tiendas, el dependiente puede mirar en su móvil qué tallas quedan y pedirlas al almacén *sin moverse*.",
+   "a": 81.606,
+   "b": 88.221
+  },
+  {
+   "t": "Pero para que todo eso funcione, la tienda tiene que saber *exactamente* qué prendas tiene.",
+   "a": 88.481,
+   "b": 92.579
+  },
+  {
+   "t": "Y ahí entra la *pistola*.",
+   "a": 92.839,
+   "b": 94.028
+  },
+  {
+   "t": "Antes, *cuarenta personas* tardaban *cinco horas* en contar un Zara.",
+   "a": 94.288,
+   "b": 97.661
+  },
+  {
+   "t": "Lo contó el Wall Street Journal en dos mil catorce.",
+   "a": 97.921,
+   "b": 100.347
+  },
+  {
+   "t": "Contar ropa a mano es lento, y se hacía cada *seis meses*.",
+   "a": 100.607,
+   "b": 103.666
+  },
+  {
+   "t": "Con las pistolas de radiofrecuencia, *diez personas* lo hacían en la mitad de tiempo.",
+   "a": 103.926,
+   "b": 107.934
+  },
+  {
+   "t": "Y ya se podía contar *cada seis semanas*.",
+   "a": 108.194,
+   "b": 110.366
+  },
+  {
+   "t": "El truco está en un *chip* escondido en la etiqueta o en la alarma de la prenda.",
+   "a": 110.626,
+   "b": 114.077
+  },
+  {
+   "t": "Con el código de barras hay que ver la etiqueta y leerla *una a una*.",
+   "a": 114.337,
+   "b": 117.425
+  },
+  {
+   "t": "El chip no: la pistola lo lee *sin verlo*, a través de la ropa, y *muchos a la vez*.",
+   "a": 117.685,
+   "b": 122.082
+  },
+  {
+   "t": "Ese chip *no lleva pila*.",
+   "a": 122.342,
+   "b": 123.571
+  },
+  {
+   "t": "Va pegado a una antena plana, muy *fina*.",
+   "a": 123.831,
+   "b": 126.005
+  },
+  {
+   "t": "La pistola emite *ondas de radio*. La antena del chip recoge un poco de esa energía…",
+   "a": 126.265,
+   "b": 131.375
+  },
+  {
+   "t": "y con ella el chip se enciende un instante y *contesta* con su número.",
+   "a": 131.825,
+   "b": 134.898
+  },
+  {
+   "t": "Ese número es *único*: dice qué prenda es, qué talla y qué color.",
+   "a": 135.158,
+   "b": 138.641
+  },
+  {
+   "t": "En tiendas se usan frecuencias de entre *ochocientos sesenta y novecientos sesenta megahercios*, y se pueden leer a varios metros.",
+   "a": 138.901,
+   "b": 144.827
+  },
+  {
+   "t": "Un estudio de la Universidad de Auburn midió que, sin estos chips, el inventario de las tiendas acertaba de media un *sesenta y tres por ciento*.",
+   "a": 145.087,
+   "b": 151.768
+  },
+  {
+   "t": "Con ellos, un *noventa y cinco*.",
+   "a": 152.028,
+   "b": 153.688
+  },
+  {
+   "t": "Inditex compró *quinientos millones* de chips solo para empezar.",
+   "a": 153.948,
+   "b": 156.841
+  },
+  {
+   "t": "Y su presidente de entonces lo resumió así: \"cambia toda la operativa de la *tienda*\".",
+   "a": 157.101,
+   "b": 161.153
+  },
+  {
+   "t": "Durante años, el chip iba dentro de la *alarma de plástico*, que se quita en caja y se reutiliza.",
+   "a": 161.413,
+   "b": 166.211
+  },
+  {
+   "t": "En marzo de dos mil veinticinco, Zara empezó a probar en cuatro tiendas de España una alarma *invisible*:",
+   "a": 166.471,
+   "b": 171.299
+  },
+  {
+   "t": "un chip blando dentro de la propia *prenda*.",
+   "a": 171.399,
+   "b": 173.342
+  },
+  {
+   "t": "Al cobrar, el dependiente lo *desactiva* con su móvil, y ya puedes salir sin *pitar*.",
+   "a": 173.602,
+   "b": 177.673
+  },
+  {
+   "t": "Con música lenta, compras más. Lo midieron en *mil novecientos ochenta y dos*.",
+   "a": 177.933,
+   "b": 182.78
+  },
+  {
+   "t": "Un estudio en un supermercado comparó música lenta y rápida:",
+   "a": 183.04,
+   "b": 185.903
+  },
+  {
+   "t": "con la lenta, la gente caminaba más despacio, pasaba más tiempo dentro y *gastaba más*.",
+   "a": 186.003,
+   "b": 190.482
+  },
+  {
+   "t": "Otro truco: los precios que acaban en noventa y cinco o noventa y nueve.",
+   "a": 190.742,
+   "b": 194.049
+  },
+  {
+   "t": "Un estudio de dos mil cinco vio que nos fijamos en el *primer número*:",
+   "a": 194.309,
+   "b": 197.322
+  },
+  {
+   "t": "diecinueve con noventa y cinco \"parece\" mucho menos que *veinte*.",
+   "a": 197.422,
+   "b": 200.472
+  },
+  {
+   "t": "Y la entrada: los primeros metros de una tienda son una *zona de aterrizaje*.",
+   "a": 200.732,
+   "b": 204.273
+  },
+  {
+   "t": "Al entrar aún vamos acelerados, así que lo importante se pone un poco más *adentro*.",
+   "a": 204.533,
+   "b": 208.477
+  },
+  {
+   "t": "Zara añade su propio truco: la *escasez*.",
+   "a": 208.737,
+   "b": 210.893
+  },
+  {
+   "t": "Pocas unidades y prendas que cambian cada semana te dicen: \"si te gusta, es *ahora o nunca*\".",
+   "a": 211.153,
+   "b": 215.707
+  },
+  {
+   "t": "¿Y la publicidad? Zara apenas ha hecho anuncios en su historia:",
+   "a": 215.967,
+   "b": 219.727
+  },
+  {
+   "t": "su anuncio son sus tiendas, en las mejores calles de cada *ciudad*.",
+   "a": 219.827,
+   "b": 222.975
+  },
+  {
+   "t": "Todo empezó en una sola tienda de *A Coruña*, en mil novecientos setenta y cinco.",
+   "a": 223.235,
+   "b": 226.934
+  },
+  {
+   "t": "Hoy Inditex vende casi *cuarenta mil millones de euros* al año.",
+   "a": 227.194,
+   "b": 230.126
+  },
+  {
+   "t": "Y gran parte del secreto no está en la ropa, sino en lo que *no ves*:",
+   "a": 230.386,
+   "b": 233.583
+  },
+  {
+   "t": "camiones dos veces por semana, poca ropa de cada modelo… y un chip que se cuenta *solo*.",
+   "a": 233.683,
+   "b": 238.048
+  },
+  {
+   "t": "¿Qué otra tienda o empresa quieres que expliquemos por dentro? Déjalo en los *comentarios*.",
+   "a": 238.308,
+   "b": 243.218
+  },
+  {
+   "t": "Si te ha gustado, *suscríbete*. Es gratis y nos ayuda *muchísimo*.",
+   "a": 243.478,
+   "b": 247.941
+  }
+ ]
+}
