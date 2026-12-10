@@ -4,7 +4,7 @@ name: Buscar y descargar fotos de Wikimedia Commons
 #  - <carpeta>/lista.txt: "clave|nombre del archivo en Commons" -> <clave>.jpg (1920 px) + meta.json (autor y licencia)
 on:
   push:
-    branches: [claude/project-thread-b73ci7]
+    branches: [claude/project-thread-b73ci7, claude/project-thread-9ag3f4]
     paths: ['*-fotos/busqueda.txt', '*-fotos/lista.txt']
 permissions:
   contents: write

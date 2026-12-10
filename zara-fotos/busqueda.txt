@@ -1,0 +1,12 @@
+zara_tienda|Zara store facade
+zara_coruna|Zara Juan Flórez Coruña
+zara_granvia|Zara Gran Vía Madrid
+zara_interior|Zara store interior
+inditex_sede|Inditex Arteixo
+inditex_log|Inditex centro logístico
+rfid_etiqueta|RFID tag UHF antenna
+rfid_lector|RFID handheld reader
+rfid_ropa|RFID label clothing
+alarma_ropa|security tag clothing anti-theft
+cod_barras|barcode scanner retail
+camion_inditex|Inditex truck
