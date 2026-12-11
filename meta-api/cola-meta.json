@@ -37,7 +37,13 @@
     "texto": "El Niño 2026 viene muy fuerte: la OMM prevé hasta +3,8 °C en el Pacífico ecuatorial en diciembre, y seguirá hasta febrero.\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#ElNiño #clima #océano #ciencia #sabíasque",
     "portada_url": "https://static.metricool.com/planner/202611/8295261-file-6129850234512335325.jpeg",
     "metricool_id": 453741161,
-    "error": "Subida a Instagram falló: HTTP 500 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"{\\\"success\\\":false,\\\"error\\\":{\\\"message\\\":\\\"unknown error\\\"}}\"}}"
+    "hecho": {
+      "cuando": "2026-12-11T05:06:33.675813+00:00",
+      "red": "instagram",
+      "id": "17998792347065398",
+      "url": "https://www.instagram.com/reel/Dgy8BxgCwAG/",
+      "contenedor": "18085642292466161"
+    }
   },
   {
     "cuando": "2026-12-12T06:00:00+01:00",

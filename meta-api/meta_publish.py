@@ -123,7 +123,9 @@ def reels_ig_hoy(ig_id, dia):
     return n
 
 
-def ig_reel(video, texto, portada_url=None, portada_seg=None, feed=True, forzar=False):
+def ig_reel(video, texto, portada_url=None, portada_seg=None, feed=True, forzar=False, video_url=None):
+    """Con video_url (URL pública) Instagram descarga el vídeo él mismo: es lo fiable.
+    La subida local reanudable a rupload dio ProcessingFailedError con el token de Página (11-dic)."""
     i = ids()
     if not i["ig"]:
         raise MetaError("No hay cuenta de Instagram vinculada a la Página.")
@@ -136,13 +138,17 @@ def ig_reel(video, texto, portada_url=None, portada_seg=None, feed=True, forzar=
         params["cover_url"] = portada_url
     if portada_seg is not None:
         params["thumb_offset"] = str(int(portada_seg * 1000))
+    if video_url:
+        params.pop("upload_type")
+        params["video_url"] = video_url
     cont = api("POST", f"{i['ig']}/media", **params)["id"]
-    size = os.path.getsize(video)
-    with open(video, "rb") as f:
-        r = requests.post(f"{RUPLOAD_IG}/{cont}", data=f, timeout=600, headers={
-            "Authorization": f"OAuth {token()}", "offset": "0", "file_size": str(size)})
-    if r.status_code >= 400 or not r.json().get("success"):
-        raise MetaError(f"Subida a Instagram falló: HTTP {r.status_code} {r.text[:300]}")
+    if not video_url:
+        size = os.path.getsize(video)
+        with open(video, "rb") as f:
+            r = requests.post(f"{RUPLOAD_IG}/{cont}", data=f, timeout=600, headers={
+                "Authorization": f"OAuth {token()}", "offset": "0", "file_size": str(size)})
+        if r.status_code >= 400 or not r.json().get("success"):
+            raise MetaError(f"Subida a Instagram falló: HTTP {r.status_code} {r.text[:300]}")
     for _ in range(60):  # hasta ~10 min de procesado
         st = api("GET", cont, fields="status_code,status")
         if st.get("status_code") == "FINISHED":
@@ -216,13 +222,13 @@ def cola(args):
         texto = it.get("texto") or open(os.path.join(base, it["texto_archivo"]), encoding="utf-8").read().strip()
         nombre = it.get("video") or it.get("video_url")
         try:
-            if it.get("video_url"):
-                video = descargar(it["video_url"])
+            if it["red"] == "instagram" and it.get("video_url"):
+                res = ig_reel(None, texto, it.get("portada_url"), it.get("portada_seg"),
+                              video_url=it["video_url"])
+            elif it["red"] == "instagram":
+                res = ig_reel(os.path.join(base, it["video"]), texto, it.get("portada_url"), it.get("portada_seg"))
             else:
-                video = os.path.join(base, it["video"])
-            if it["red"] == "instagram":
-                res = ig_reel(video, texto, it.get("portada_url"), it.get("portada_seg"))
-            else:
+                video = descargar(it["video_url"]) if it.get("video_url") else os.path.join(base, it["video"])
                 res = fb_reel(video, texto, it.get("titulo"))
             it["hecho"] = {"cuando": dt.datetime.now(dt.timezone.utc).isoformat(), **res}
             it.pop("error", None)
