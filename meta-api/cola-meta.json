@@ -52,7 +52,14 @@
     "video_url": "https://static.metricool.com/planner/202611/8295261-file-2950532692561465492.mp4",
     "texto": "ES-Alert suena aunque tengas el móvil en silencio o en No molestar, y la Alerta de Protección Civil no se puede desactivar. Te contamos por qué y qué móviles la reciben.\n\n#ESAlert #móvil #protecciónCivil #emergencias #sabíasque",
     "portada_url": "https://static.metricool.com/planner/202611/8295261-file-11542611966516579930.jpeg",
-    "metricool_id": 447264996
+    "metricool_id": 447264996,
+    "hecho": {
+      "cuando": "2026-12-12T05:05:02.092808+00:00",
+      "red": "instagram",
+      "id": "18083015825750110",
+      "url": "https://www.instagram.com/reel/Dg1gp7nhnlX/",
+      "contenedor": "18085943900466161"
+    }
   },
   {
     "cuando": "2026-12-12T06:00:00+01:00",
@@ -60,7 +67,14 @@
     "tema": "ES-Alert S3",
     "video_url": "https://static.metricool.com/planner/202611/8295261-file-2950532692561465492.mp4",
     "texto": "ES-Alert suena aunque tengas el móvil en silencio o en No molestar, y la Alerta de Protección Civil no se puede desactivar. Te contamos por qué y qué móviles la reciben.\n\n#ESAlert #móvil #protecciónCivil #emergencias #sabíasque",
-    "metricool_id": 447264996
+    "metricool_id": 447264996,
+    "hecho": {
+      "cuando": "2026-12-12T05:05:12.037657+00:00",
+      "red": "facebook",
+      "id": "1691841612735783",
+      "url": "https://www.facebook.com/reel/1691841612735783",
+      "programado": null
+    }
   },
   {
     "cuando": "2026-12-13T06:00:00+01:00",
