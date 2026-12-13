@@ -83,7 +83,14 @@
     "video_url": "https://static.metricool.com/planner/202611/8295261-file-7733257516012101419.mp4",
     "texto": "Las Gemínidas 2026 alcanzan su máximo la noche del domingo 13 al lunes 14 de diciembre de 2026: hasta 120 estrellas fugaces por hora con cielo oscuro. Te contamos a qué hora mirar desde España y Latinoamérica y por qué esta lluvia de estrellas viene de un asteroide.\n\n#Gemínidas #lluviadeestrellas #astronomía #espacio #cielo",
     "portada_url": "https://static.metricool.com/planner/202611/8295261-file-2156512785132905515.jpeg",
-    "metricool_id": 447265015
+    "metricool_id": 447265015,
+    "hecho": {
+      "cuando": "2026-12-13T14:05:24.213890+00:00",
+      "red": "instagram",
+      "id": "18378473866244878",
+      "url": "https://www.instagram.com/reel/Dg5DPcmhcN3/",
+      "contenedor": "18086368064466161"
+    }
   },
   {
     "cuando": "2026-12-13T06:00:00+01:00",
@@ -91,7 +98,14 @@
     "tema": "Gemínidas",
     "video_url": "https://static.metricool.com/planner/202611/8295261-file-7733257516012101419.mp4",
     "texto": "Las Gemínidas 2026 alcanzan su máximo la noche del domingo 13 al lunes 14 de diciembre de 2026: hasta 120 estrellas fugaces por hora con cielo oscuro. Te contamos a qué hora mirar desde España y Latinoamérica y por qué esta lluvia de estrellas viene de un asteroide.\n\n#Gemínidas #lluviadeestrellas #astronomía #espacio #cielo",
-    "metricool_id": 447265015
+    "metricool_id": 447265015,
+    "hecho": {
+      "cuando": "2026-12-13T14:05:35.127013+00:00",
+      "red": "facebook",
+      "id": "2263885214530885",
+      "url": "https://www.facebook.com/reel/2263885214530885",
+      "programado": null
+    }
   },
   {
     "cuando": "2026-12-14T06:00:00+01:00",
