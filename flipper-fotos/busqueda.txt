@@ -1,11 +1,8 @@
-flipper|Flipper Zero
-flipper2|Flipper Zero device
-flipper3|Flipper Zero hacking multi-tool
-zhovner|Pavel Zhovner
-llave|car key fob remote
-garaje|garage door opener remote
-tarjeta|contactless payment card
-datafono|contactless payment terminal
-tarjeta_acceso|RFID access card reader door
-mando_tele|television remote control infrared
-iphone|iPhone 15
+llave|keyless remote car key
+llave2|car key remote
+garaje|garage door remote control
+ottawa|Parliament Hill Ottawa Centre Block
+iphone|iPhone 15 Pro
+iphone2|iPhone notification screen
+coche|car theft
+oficina|access control card reader
