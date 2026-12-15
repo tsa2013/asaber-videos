@@ -1,0 +1,13 @@
+hero|Flipper Zero.jpg
+mano|Flipper Zero multitool resting in human palm outdoors.jpg
+pila|Flipper Zero device size comparison with AA battery.jpg
+placa|Flipper Zero main board 2 side.png
+ir_ibutton|Flipper Zero infrared and ibutton.jpg
+nfc_pcb|Flipper zero nfc pcb.jpg
+funda|Flipper Zero in orange silicone bumper handheld angled view.jpg
+mando_ir|Remote control infrared.jpg
+datafono|Ingenico iPP350 payment terminal.jpg
+tarjeta|Contactless Payment Card opened to show RF antenna.jpg
+ottawa|Centre Block - Parliament Hill.jpg
+llaves|Second generation Honda HR-V keyfobs.jpg
+iphone|IPhone 15 pro.png

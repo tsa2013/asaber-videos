@@ -1,8 +1,0 @@
-llave|keyless remote car key
-llave2|car key remote
-garaje|garage door remote control
-ottawa|Parliament Hill Ottawa Centre Block
-iphone|iPhone 15 Pro
-iphone2|iPhone notification screen
-coche|car theft
-oficina|access control card reader
