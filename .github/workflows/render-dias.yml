@@ -1,0 +1,37 @@
+name: Render días cortos (Blender Cycles, máxima calidad)
+on:
+  push:
+    branches: [claude/project-thread-m9em3e]
+    paths: ['render-dias/modelo_tierra.py', '.github/workflows/render-dias.yml']
+  workflow_dispatch:
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        include: [{"shot": "dic", "fmt": "H", "a": 1, "b": 30}, {"shot": "dic", "fmt": "H", "a": 31, "b": 60}, {"shot": "dic", "fmt": "H", "a": 61, "b": 90}, {"shot": "dic", "fmt": "H", "a": 91, "b": 120}, {"shot": "dic", "fmt": "H", "a": 121, "b": 150}, {"shot": "dic", "fmt": "H", "a": 151, "b": 180}, {"shot": "dic", "fmt": "H", "a": 181, "b": 210}, {"shot": "dic", "fmt": "H", "a": 211, "b": 240}, {"shot": "dic", "fmt": "H", "a": 241, "b": 270}, {"shot": "dic", "fmt": "H", "a": 271, "b": 300}, {"shot": "jun", "fmt": "H", "a": 1, "b": 30}, {"shot": "jun", "fmt": "H", "a": 31, "b": 60}, {"shot": "jun", "fmt": "H", "a": 61, "b": 90}, {"shot": "jun", "fmt": "H", "a": 91, "b": 120}, {"shot": "jun", "fmt": "H", "a": 121, "b": 150}, {"shot": "jun", "fmt": "H", "a": 151, "b": 180}, {"shot": "jun", "fmt": "H", "a": 181, "b": 210}, {"shot": "jun", "fmt": "H", "a": 211, "b": 240}, {"shot": "jun", "fmt": "H", "a": 241, "b": 270}, {"shot": "jun", "fmt": "H", "a": 271, "b": 300}, {"shot": "orbita", "fmt": "H", "a": 1, "b": 30}, {"shot": "orbita", "fmt": "H", "a": 31, "b": 60}, {"shot": "orbita", "fmt": "H", "a": 61, "b": 90}, {"shot": "orbita", "fmt": "H", "a": 91, "b": 120}, {"shot": "orbita", "fmt": "H", "a": 121, "b": 150}, {"shot": "orbita", "fmt": "H", "a": 151, "b": 180}, {"shot": "orbita", "fmt": "H", "a": 181, "b": 210}, {"shot": "orbita", "fmt": "H", "a": 211, "b": 240}, {"shot": "orbita", "fmt": "H", "a": 241, "b": 270}, {"shot": "orbita", "fmt": "H", "a": 271, "b": 300}, {"shot": "orbita", "fmt": "H", "a": 301, "b": 330}, {"shot": "orbita", "fmt": "H", "a": 331, "b": 360}, {"shot": "dic", "fmt": "V", "a": 1, "b": 30}, {"shot": "dic", "fmt": "V", "a": 31, "b": 60}, {"shot": "dic", "fmt": "V", "a": 61, "b": 90}, {"shot": "dic", "fmt": "V", "a": 91, "b": 120}, {"shot": "dic", "fmt": "V", "a": 121, "b": 150}, {"shot": "dic", "fmt": "V", "a": 151, "b": 180}, {"shot": "dic", "fmt": "V", "a": 181, "b": 210}, {"shot": "dic", "fmt": "V", "a": 211, "b": 240}, {"shot": "dic", "fmt": "V", "a": 241, "b": 270}, {"shot": "dic", "fmt": "V", "a": 271, "b": 300}, {"shot": "jun", "fmt": "V", "a": 1, "b": 30}, {"shot": "jun", "fmt": "V", "a": 31, "b": 60}, {"shot": "jun", "fmt": "V", "a": 61, "b": 90}, {"shot": "jun", "fmt": "V", "a": 91, "b": 120}, {"shot": "jun", "fmt": "V", "a": 121, "b": 150}, {"shot": "jun", "fmt": "V", "a": 151, "b": 180}, {"shot": "jun", "fmt": "V", "a": 181, "b": 210}, {"shot": "jun", "fmt": "V", "a": 211, "b": 240}, {"shot": "jun", "fmt": "V", "a": 241, "b": 270}, {"shot": "jun", "fmt": "V", "a": 271, "b": 300}, {"shot": "orbita", "fmt": "V", "a": 1, "b": 30}, {"shot": "orbita", "fmt": "V", "a": 31, "b": 60}, {"shot": "orbita", "fmt": "V", "a": 61, "b": 90}, {"shot": "orbita", "fmt": "V", "a": 91, "b": 120}, {"shot": "orbita", "fmt": "V", "a": 121, "b": 150}, {"shot": "orbita", "fmt": "V", "a": 151, "b": 180}, {"shot": "orbita", "fmt": "V", "a": 181, "b": 210}, {"shot": "orbita", "fmt": "V", "a": 211, "b": 240}, {"shot": "orbita", "fmt": "V", "a": 241, "b": 270}, {"shot": "orbita", "fmt": "V", "a": 271, "b": 300}, {"shot": "orbita", "fmt": "V", "a": 301, "b": 330}, {"shot": "orbita", "fmt": "V", "a": 331, "b": 360}]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: render-dias
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Instalar Blender (bpy)
+        run: pip install -q bpy numpy pillow
+      - name: Renderizar ${{ matrix.shot }} ${{ matrix.fmt }} ${{ matrix.a }}-${{ matrix.b }}
+        env:
+          TEX_DIR: ${{ github.workspace }}/render-dias/tex/
+        run: |
+          mkdir -p out
+          python render-dias/modelo_tierra.py out --shot ${{ matrix.shot }} --fmt ${{ matrix.fmt }} --frames ${{ matrix.a }}-${{ matrix.b }} --samples 48 2>&1 | grep -E "^frame|Error|Traceback" || true
+          ls out/${{ matrix.shot }}_${{ matrix.fmt }} | wc -l
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dias-${{ matrix.shot }}-${{ matrix.fmt }}-${{ matrix.a }}
+          path: out/${{ matrix.shot }}_${{ matrix.fmt }}/*.png
+          retention-days: 7
+          compression-level: 0
