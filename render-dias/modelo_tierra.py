@@ -184,7 +184,7 @@ if A.shot in ('dic', 'jun'):
     key(giro, 'rotation_euler', 1, Euler((0, 0, math.radians(-50))))
     key(giro, 'rotation_euler', NF, Euler((0, 0, math.radians(-20))))
     lineal(giro)
-    lejos = 6.4 if A.fmt == 'H' else 9.6
+    lejos = 6.4 if A.fmt == 'H' else 5.0
     def pos(ang, d, z):
         a_ = math.radians(ang); return Vector((d * math.sin(a_), -d * math.cos(a_), z))
     zc = 3.4 if A.shot == 'dic' else 2.0
@@ -218,7 +218,7 @@ elif A.shot == 'orbita':
     if A.fmt == 'H':
         cam = camara((0, -21, 14.5), (0, -2.6, -2.2), lente=30)
     else:
-        cam = camara((0, -15, 30), (0, -0.5, -0.5), lente=30)
+        cam = camara((0, -19, 37.5), (0, -0.5, -0.5), lente=30)
     # halo del Sol: esfera mayor con emisión que se desvanece hacia el borde
     mh = bpy.data.materials.new('Halo'); mh.use_nodes = True; n = mh.node_tree.nodes; l = mh.node_tree.links; n.clear()
     lw = n.new('ShaderNodeLayerWeight'); lw.inputs['Blend'].default_value = 0.5
