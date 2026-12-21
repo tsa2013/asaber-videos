@@ -182,7 +182,7 @@ for o in pz: hijo(o, plat)
 ganchos = []
 for s in (-1, 1):
     g = vacio(f'gpiv{s}', (s * 0.72, 0, 2.42)); hijo(g, plat)
-    gb = caja((0.42, 0.12, 0.11), (s * 0.72 + s * 0.17, 0, 2.42), mat(ROJO, 0.5, nombre='rojo'), 'gancho', cont=0.022)
+    gb = caja((0.5, 0.16, 0.14), (s * 0.72 + s * 0.2, -0.05, 2.42), mat(ROJO, 0.5, nombre='rojo'), 'gancho', cont=0.022)
     hijo(gb, g); ganchos.append((g, s))
 
 # muñeco de bloques (gorra amarilla, camiseta azul de marca)
@@ -371,7 +371,7 @@ def plano(nombre, f):
         k = eback(x / 0.3)
         for g, s in ganchos: ver(g, True); escala(g, k)
         estado(h=3.0, tension=0.25 + 0.08 * math.sin(T * 6), ganchos_ab=0.0)
-        pon_camara(vlerp((1.6, -3.4, 5.4), (1.2, -2.8, 5.8), ease(x)), (0.55, 0, 5.4), 30)
+        pon_camara(vlerp((-0.2, -3.6, 5.2), (0.0, -3.0, 5.5), ease(x)), (0.75, 0, 5.45), 30)
 
     elif nombre == 'freno':
         rt = 0.18; ct = 0.42
@@ -384,7 +384,7 @@ def plano(nombre, f):
             estado(h=3.0 - caida, rota=(6.2, clamp(u * 3), eout(u * 3)), ganchos_ab=ab, tension=0.0)
             sh = 0.08 * max(0, 1 - abs(x - ct) / 0.1)
         k = ease((x - 0.55) / 0.45)
-        pon_camara(vlerp((1.6, -3.4, 5.6), (2.6, -8.0, 4.8), k), (lerp(0.55, 0.2, k) + sh * math.sin(T * 90), 0, lerp(5.2, 4.2, k) + sh), lerp(30, 32, k))
+        pon_camara(vlerp((0.0, -3.0, 5.5), (2.6, -8.0, 4.8), k), (lerp(0.75, 0.2, k) + sh * math.sin(T * 90), 0, lerp(5.3, 4.2, k) + sh), lerp(30, 32, k))
 
     elif nombre == 'quieta':
         ver(mun, True); escala(mun, eback(x / 0.35))
