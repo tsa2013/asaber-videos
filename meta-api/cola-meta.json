@@ -276,14 +276,28 @@
     "tema": "Días cortos S1",
     "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-m9em3e/dias-videos/dias_s1.mp4",
     "texto": "Solsticio de invierno: el 21 de diciembre de 2026 es el día más corto del año. En Madrid, 9 h 17 min de Sol; en junio, más de 15 horas. La culpa es de la inclinación de la Tierra, unos 23,4 grados. 🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#solsticio #invierno #astronomía #ciencia #curiosidades",
-    "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-m9em3e/dias-videos/portada_dias_s1.jpg"
+    "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-m9em3e/dias-videos/portada_dias_s1.jpg",
+    "hecho": {
+      "cuando": "2026-12-21T05:04:49.829503+00:00",
+      "red": "instagram",
+      "id": "18115338542101482",
+      "url": "https://www.instagram.com/reel/DhMrx5CB2os/",
+      "contenedor": "18088800062466161"
+    }
   },
   {
     "cuando": "2026-12-21T06:00:00+01:00",
     "red": "facebook",
     "tema": "Días cortos S1",
     "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-m9em3e/dias-videos/dias_s1.mp4",
-    "texto": "Solsticio de invierno: el 21 de diciembre de 2026 es el día más corto del año. En Madrid, 9 h 17 min de Sol; en junio, más de 15 horas. La culpa es de la inclinación de la Tierra, unos 23,4 grados. 🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#solsticio #invierno #astronomía #ciencia #curiosidades"
+    "texto": "Solsticio de invierno: el 21 de diciembre de 2026 es el día más corto del año. En Madrid, 9 h 17 min de Sol; en junio, más de 15 horas. La culpa es de la inclinación de la Tierra, unos 23,4 grados. 🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#solsticio #invierno #astronomía #ciencia #curiosidades",
+    "hecho": {
+      "cuando": "2026-12-21T05:04:58.830804+00:00",
+      "red": "facebook",
+      "id": "1204348228604538",
+      "url": "https://www.facebook.com/reel/1204348228604538",
+      "programado": null
+    }
   },
   {
     "cuando": "2026-12-22T06:00:00+01:00",
