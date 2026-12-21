@@ -1,0 +1,34 @@
+name: Render ascensor (Short de prueba, Blender Cycles)
+on:
+  push:
+    branches: [claude/project-thread-6fx7k1]
+    paths: ['render-ascensor/escena3d_ascensor.py', '.github/workflows/render-ascensor.yml']
+  workflow_dispatch:
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        include: [{"plano": "gancho", "nf": 180, "a": 0, "b": 40}, {"plano": "gancho", "nf": 180, "a": 40, "b": 80}, {"plano": "gancho", "nf": 180, "a": 80, "b": 120}, {"plano": "gancho", "nf": 180, "a": 120, "b": 160}, {"plano": "gancho", "nf": 180, "a": 160, "b": 180}, {"plano": "simple", "nf": 117, "a": 0, "b": 40}, {"plano": "simple", "nf": 117, "a": 40, "b": 80}, {"plano": "simple", "nf": 117, "a": 80, "b": 117}, {"plano": "railes", "nf": 75, "a": 0, "b": 40}, {"plano": "railes", "nf": 75, "a": 40, "b": 75}, {"plano": "cae", "nf": 80, "a": 0, "b": 40}, {"plano": "cae", "nf": 80, "a": 40, "b": 80}, {"plano": "dientes", "nf": 86, "a": 0, "b": 40}, {"plano": "dientes", "nf": 86, "a": 40, "b": 80}, {"plano": "dientes", "nf": 86, "a": 80, "b": 86}, {"plano": "ganchos", "nf": 86, "a": 0, "b": 40}, {"plano": "ganchos", "nf": 86, "a": 40, "b": 80}, {"plano": "ganchos", "nf": 86, "a": 80, "b": 86}, {"plano": "freno", "nf": 110, "a": 0, "b": 40}, {"plano": "freno", "nf": 110, "a": 40, "b": 80}, {"plano": "freno", "nf": 110, "a": 80, "b": 110}, {"plano": "quieta", "nf": 52, "a": 0, "b": 40}, {"plano": "quieta", "nf": 52, "a": 40, "b": 52}, {"plano": "expo", "nf": 90, "a": 0, "b": 40}, {"plano": "expo", "nf": 90, "a": 40, "b": 80}, {"plano": "expo", "nf": 90, "a": 80, "b": 90}, {"plano": "cabina", "nf": 121, "a": 0, "b": 40}, {"plano": "cabina", "nf": 121, "a": 40, "b": 80}, {"plano": "cabina", "nf": 121, "a": 80, "b": 120}, {"plano": "cabina", "nf": 121, "a": 120, "b": 121}, {"plano": "cta", "nf": 90, "a": 0, "b": 40}, {"plano": "cta", "nf": 90, "a": 40, "b": 80}, {"plano": "cta", "nf": 90, "a": 80, "b": 90}]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: render-ascensor
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Instalar Blender (bpy)
+        run: pip install -q bpy numpy
+      - name: Renderizar ${{ matrix.plano }} ${{ matrix.a }}-${{ matrix.b }}
+        run: |
+          python render-ascensor/escena3d_ascensor.py out ${{ matrix.plano }} ${{ matrix.nf }} --desde ${{ matrix.a }} --hasta ${{ matrix.b }} --pct 100 --samples 24 2>&1 | grep -E "^ok|Error|Traceback" || true
+          ls out | wc -l
+      - uses: actions/upload-artifact@v4
+        with:
+          name: asc-${{ matrix.plano }}-${{ matrix.a }}
+          path: out/*.png
+          retention-days: 7
+          compression-level: 0
