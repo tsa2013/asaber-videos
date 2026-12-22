@@ -1,603 +1,619 @@
 [
-  {
-    "cuando": "2026-12-06T06:00:00+01:00",
-    "red": "instagram",
-    "tema": "cascos S2 (cabras)",
-    "video_url": "https://static.metricool.com/planner/202611/8295261-file-2846819744127090867.mp4",
-    "portada_url": "https://static.metricool.com/planner/202611/8295261-file-13888524065038392033.jpeg",
-    "texto": "Hay cabras que acaban pastando de rodillas por las pezuñas sin cortar. Cortarlas evita que atrapen barro y estiércol y cojeen por el pedero. Así se hace, y por qué se para al ver el rosa.\n\n¿Quieres la historia entera? Búscanos en YouTube como A Saber\n\n#cabras #granja #pezuñas #animales #curiosidades",
-    "metricool_id": 455506261,
-    "hecho": {
-      "cuando": "2026-12-06T09:00:00+01:00",
-      "via": "metricool",
-      "metricool_id": 456136977,
-      "nota": "La tarea de las 6:03 se paró a pedir permiso; se publicó por Metricool"
-    },
-    "metricool_nota": "pasado a borrador en Metricool el 5-dic (no publica alli)"
+ {
+  "cuando": "2026-12-06T06:00:00+01:00",
+  "red": "instagram",
+  "tema": "cascos S2 (cabras)",
+  "video_url": "https://static.metricool.com/planner/202611/8295261-file-2846819744127090867.mp4",
+  "portada_url": "https://static.metricool.com/planner/202611/8295261-file-13888524065038392033.jpeg",
+  "texto": "Hay cabras que acaban pastando de rodillas por las pezuñas sin cortar. Cortarlas evita que atrapen barro y estiércol y cojeen por el pedero. Así se hace, y por qué se para al ver el rosa.\n\n¿Quieres la historia entera? Búscanos en YouTube como A Saber\n\n#cabras #granja #pezuñas #animales #curiosidades",
+  "metricool_id": 455506261,
+  "hecho": {
+   "cuando": "2026-12-06T09:00:00+01:00",
+   "via": "metricool",
+   "metricool_id": 456136977,
+   "nota": "La tarea de las 6:03 se paró a pedir permiso; se publicó por Metricool"
   },
-  {
-    "cuando": "2026-12-06T06:00:00+01:00",
-    "red": "facebook",
-    "tema": "cascos S2 (cabras)",
-    "video_url": "https://static.metricool.com/planner/202611/8295261-file-2846819744127090867.mp4",
-    "texto": "Hay cabras que acaban pastando de rodillas por las pezuñas sin cortar. Cortarlas evita que atrapen barro y estiércol y cojeen por el pedero. Así se hace, y por qué se para al ver el rosa.\n\n¿Quieres la historia entera? Búscanos en YouTube como A Saber\n\n#cabras #granja #pezuñas #animales #curiosidades",
-    "hecho": {
-      "cuando": "2026-12-06T23:23:06.368923+00:00",
-      "red": "facebook",
-      "id": "1580564800502490",
-      "url": "https://www.facebook.com/reel/1580564800502490",
-      "programado": null
-    }
-  },
-  {
-    "cuando": "2026-12-11T06:00:00+01:00",
-    "red": "instagram",
-    "tema": "El Niño S2",
-    "video_url": "https://static.metricool.com/planner/202611/8295261-file-15822447478250230813.mp4",
-    "texto": "El Niño 2026 viene muy fuerte: la OMM prevé hasta +3,8 °C en el Pacífico ecuatorial en diciembre, y seguirá hasta febrero.\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#ElNiño #clima #océano #ciencia #sabíasque",
-    "portada_url": "https://static.metricool.com/planner/202611/8295261-file-6129850234512335325.jpeg",
-    "metricool_id": 453741161,
-    "hecho": {
-      "cuando": "2026-12-11T05:06:33.675813+00:00",
-      "red": "instagram",
-      "id": "17998792347065398",
-      "url": "https://www.instagram.com/reel/Dgy8BxgCwAG/",
-      "contenedor": "18085642292466161"
-    }
-  },
-  {
-    "cuando": "2026-12-12T06:00:00+01:00",
-    "red": "instagram",
-    "tema": "ES-Alert S3",
-    "video_url": "https://static.metricool.com/planner/202611/8295261-file-2950532692561465492.mp4",
-    "texto": "ES-Alert suena aunque tengas el móvil en silencio o en No molestar, y la Alerta de Protección Civil no se puede desactivar. Te contamos por qué y qué móviles la reciben.\n\n#ESAlert #móvil #protecciónCivil #emergencias #sabíasque",
-    "portada_url": "https://static.metricool.com/planner/202611/8295261-file-11542611966516579930.jpeg",
-    "metricool_id": 447264996,
-    "hecho": {
-      "cuando": "2026-12-12T05:05:02.092808+00:00",
-      "red": "instagram",
-      "id": "18083015825750110",
-      "url": "https://www.instagram.com/reel/Dg1gp7nhnlX/",
-      "contenedor": "18085943900466161"
-    }
-  },
-  {
-    "cuando": "2026-12-12T06:00:00+01:00",
-    "red": "facebook",
-    "tema": "ES-Alert S3",
-    "video_url": "https://static.metricool.com/planner/202611/8295261-file-2950532692561465492.mp4",
-    "texto": "ES-Alert suena aunque tengas el móvil en silencio o en No molestar, y la Alerta de Protección Civil no se puede desactivar. Te contamos por qué y qué móviles la reciben.\n\n#ESAlert #móvil #protecciónCivil #emergencias #sabíasque",
-    "metricool_id": 447264996,
-    "hecho": {
-      "cuando": "2026-12-12T05:05:12.037657+00:00",
-      "red": "facebook",
-      "id": "1691841612735783",
-      "url": "https://www.facebook.com/reel/1691841612735783",
-      "programado": null
-    }
-  },
-  {
-    "cuando": "2026-12-13T06:00:00+01:00",
-    "red": "instagram",
-    "tema": "Gemínidas",
-    "video_url": "https://static.metricool.com/planner/202611/8295261-file-7733257516012101419.mp4",
-    "texto": "Las Gemínidas 2026 alcanzan su máximo la noche del domingo 13 al lunes 14 de diciembre de 2026: hasta 120 estrellas fugaces por hora con cielo oscuro. Te contamos a qué hora mirar desde España y Latinoamérica y por qué esta lluvia de estrellas viene de un asteroide.\n\n#Gemínidas #lluviadeestrellas #astronomía #espacio #cielo",
-    "portada_url": "https://static.metricool.com/planner/202611/8295261-file-2156512785132905515.jpeg",
-    "metricool_id": 447265015,
-    "hecho": {
-      "cuando": "2026-12-13T14:05:24.213890+00:00",
-      "red": "instagram",
-      "id": "18378473866244878",
-      "url": "https://www.instagram.com/reel/Dg5DPcmhcN3/",
-      "contenedor": "18086368064466161"
-    }
-  },
-  {
-    "cuando": "2026-12-13T06:00:00+01:00",
-    "red": "facebook",
-    "tema": "Gemínidas",
-    "video_url": "https://static.metricool.com/planner/202611/8295261-file-7733257516012101419.mp4",
-    "texto": "Las Gemínidas 2026 alcanzan su máximo la noche del domingo 13 al lunes 14 de diciembre de 2026: hasta 120 estrellas fugaces por hora con cielo oscuro. Te contamos a qué hora mirar desde España y Latinoamérica y por qué esta lluvia de estrellas viene de un asteroide.\n\n#Gemínidas #lluviadeestrellas #astronomía #espacio #cielo",
-    "metricool_id": 447265015,
-    "hecho": {
-      "cuando": "2026-12-13T14:05:35.127013+00:00",
-      "red": "facebook",
-      "id": "2263885214530885",
-      "url": "https://www.facebook.com/reel/2263885214530885",
-      "programado": null
-    }
-  },
-  {
-    "cuando": "2026-12-15T06:00:00+01:00",
-    "red": "instagram",
-    "tema": "Lotería S1",
-    "video_url": "https://static.metricool.com/planner/202611/8295261-file-6792286751822881250.mp4",
-    "texto": "Lotería de Navidad: un décimo tiene una posibilidad entre 100.000 de llevarse el Gordo. Y de cada 20 € que juegas, de media vuelven 14.\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#LoteríadeNavidad #ElGordo #lotería #matemáticas #curiosidades",
-    "portada_url": "https://static.metricool.com/planner/202611/8295261-file-1387203346126482763.jpeg",
-    "metricool_id": 447264271,
-    "hecho": {
-      "via": "metricool",
-      "metricool_id": 468887772,
-      "cuando": "2026-12-15T09:00:00+01:00",
-      "nota": "Token bloqueado por control de seguridad de Facebook; sale por Metricool"
-    }
-  },
-  {
-    "cuando": "2026-12-15T06:00:00+01:00",
-    "red": "facebook",
-    "tema": "Lotería S1",
-    "video_url": "https://static.metricool.com/planner/202611/8295261-file-6792286751822881250.mp4",
-    "texto": "Lotería de Navidad: un décimo tiene una posibilidad entre 100.000 de llevarse el Gordo. Y de cada 20 € que juegas, de media vuelven 14.\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#LoteríadeNavidad #ElGordo #lotería #matemáticas #curiosidades",
-    "metricool_id": 447264271,
-    "hecho": {
-      "cuando": "2026-12-15T08:02:45.617927+00:00",
-      "red": "facebook",
-      "id": "1190294090193817",
-      "url": "https://www.facebook.com/reel/1190294090193817",
-      "programado": null
-    },
-    "duplicado": {
-      "red": "facebook",
-      "id": "1038842062596489",
-      "url": "https://www.facebook.com/reel/1038842062596489",
-      "nota": "publicado 2 veces el 15-dic; duplicado BORRADO 15-dic 9:06 con OK de Tono"
-    }
-  },
-  {
-    "cuando": "2026-12-16T06:00:00+01:00",
-    "red": "instagram",
-    "tema": "Mercurio S2",
-    "video_url": "https://static.metricool.com/planner/202611/8295261-file-2639070868904332907.mp4",
-    "texto": "A 635 km de Mercurio, un fallo de software apagó el motor de BepiColombo en pleno frenazo. Esto es lo que pasó el 21 de noviembre de 2026.\n\n¿Quieres la historia entera? Búscanos en YouTube como A Saber\n\n#mercurio #bepicolombo #esa #espacio #ciencia",
-    "portada_url": "https://static.metricool.com/planner/202611/8295261-file-13464849055590437540.jpeg",
-    "metricool_id": 447264616,
-    "hecho": {
-      "cuando": "2026-12-16T05:05:37.727230+00:00",
-      "red": "instagram",
-      "id": "18002669613109010",
-      "url": "https://www.instagram.com/reel/Dg_z5RnT2e3/",
-      "contenedor": "18087236525466161"
-    }
-  },
-  {
-    "cuando": "2026-12-17T06:00:00+01:00",
-    "red": "instagram",
-    "tema": "Lotería S2",
-    "video_url": "https://static.metricool.com/planner/202611/8295261-file-5915722887637681962.mp4",
-    "texto": "Si te toca el Gordo de la Lotería de Navidad, Hacienda se queda 72.000 € de los 400.000 del décimo. Los primeros 40.000 € no pagan.\n\n¿Quieres la historia entera? Búscanos en YouTube como A Saber\n\n#LoteríadeNavidad #ElGordo #Hacienda #dinero #España",
-    "portada_url": "https://static.metricool.com/planner/202611/8295261-file-7074773032114369027.jpeg",
-    "metricool_id": 447264286,
-    "hecho": {
-      "cuando": "2026-12-17T05:04:44.230490+00:00",
-      "red": "instagram",
-      "id": "18142381825635143",
-      "url": "https://www.instagram.com/reel/DhCYlqUhDgt/",
-      "contenedor": "18087560366466161"
-    }
-  },
-  {
-    "cuando": "2026-12-17T06:00:00+01:00",
-    "red": "facebook",
-    "tema": "Lotería S2",
-    "video_url": "https://static.metricool.com/planner/202611/8295261-file-5915722887637681962.mp4",
-    "texto": "Si te toca el Gordo de la Lotería de Navidad, Hacienda se queda 72.000 € de los 400.000 del décimo. Los primeros 40.000 € no pagan.\n\n¿Quieres la historia entera? Búscanos en YouTube como A Saber\n\n#LoteríadeNavidad #ElGordo #Hacienda #dinero #España",
-    "metricool_id": 447264286,
-    "hecho": {
-      "cuando": "2026-12-17T05:04:55.608578+00:00",
-      "red": "facebook",
-      "id": "1217389790716559",
-      "url": "https://www.facebook.com/reel/1217389790716559",
-      "programado": null
-    }
-  },
-  {
-    "cuando": "2026-12-18T06:00:00+01:00",
-    "red": "instagram",
-    "tema": "Tesla FSD S2",
-    "video_url": "https://static.metricool.com/planner/202611/8295261-file-4047192002562154483.mp4",
-    "texto": "Tesla dice que su FSD v15 gestiona 25 veces mejor las situaciones críticas. El problema: no ha publicado los datos.\n\n¿Quieres la historia entera? Búscanos en YouTube como A Saber\n\n#tesla #FSD #conducciónautónoma #coches #tecnología",
-    "portada_url": "https://static.metricool.com/planner/202611/8295261-file-10565829538626827330.jpeg",
-    "metricool_id": 453741189,
-    "nota": "Movido del 14-dic (no salió)",
-    "hecho": {
-      "cuando": "2026-12-15T08:05:01.206366+00:00",
-      "red": "instagram",
-      "id": "18139831166498181",
-      "url": "https://www.instagram.com/reel/Dg9jnfoBTYG/",
-      "contenedor": "18086944496466161",
-      "nota": "Publicado a mano el 15-dic 9:04 con OK de Tono (2.º Reel del día)"
-    }
-  },
-  {
-    "cuando": "2026-12-19T06:00:00+01:00",
-    "red": "instagram",
-    "tema": "Lotería S3 bombos",
-    "video_url": "https://static.metricool.com/planner/202611/8295261-file-16346668507809922076.mp4",
-    "texto": "Los bombos de la Lotería de Navidad: el grande pesa 850 kg y lleva 100.000 bolas de madera de boj de 3 gramos cada una.\n\n#LoteríadeNavidad #ElGordo #sorteo #sabíasque #España",
-    "portada_url": "https://static.metricool.com/planner/202611/8295261-file-1548760823685061037.jpeg",
-    "metricool_id": 447265054,
-    "hecho": {
-      "cuando": "2026-12-19T05:06:52.121045+00:00",
-      "red": "instagram",
-      "id": "18031873247946232",
-      "url": "https://www.instagram.com/reel/DhHiZG8Tis0/",
-      "contenedor": "18088201634466161"
-    }
-  },
-  {
-    "cuando": "2026-12-19T06:00:00+01:00",
-    "red": "facebook",
-    "tema": "Lotería S3 bombos",
-    "video_url": "https://static.metricool.com/planner/202611/8295261-file-16346668507809922076.mp4",
-    "texto": "Los bombos de la Lotería de Navidad: el grande pesa 850 kg y lleva 100.000 bolas de madera de boj de 3 gramos cada una.\n\n#LoteríadeNavidad #ElGordo #sorteo #sabíasque #España",
-    "metricool_id": 447265054,
-    "hecho": {
-      "cuando": "2026-12-19T05:07:03.967384+00:00",
-      "red": "facebook",
-      "id": "1207056498334986",
-      "url": "https://www.facebook.com/reel/1207056498334986",
-      "programado": null
-    }
-  },
-  {
-    "cuando": "2026-12-20T06:00:00+01:00",
-    "red": "instagram",
-    "tema": "Humor tostadora (v2, OK de Tono 10-dic)",
-    "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-qia6cm/humor-media/consejos_tostadora_v2.mp4",
-    "texto": "Para tostar pan, lo recomendable es una tostadora y no un motor de cohete de Starship 🚀 Más de 250 toneladas de empuje… y el propulsor lleva 33.\n\n🎬 ¿A dónde va ese cohete? Vídeo completo en nuestro canal de YouTube: A Saber\n\nFotos: SpaceX (CC0), Brandon De Young y Osunpokeh (CC BY-SA 4.0), vía Wikimedia Commons.\n\n#Starship #SpaceX #humor #datoscuriosos #sabíasque",
-    "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-qia6cm/humor-media/portada_tostadora_v2.jpg",
-    "metricool_id": 462550033,
-    "hecho": {
-      "cuando": "2026-12-20T05:05:33.657058+00:00",
-      "red": "instagram",
-      "id": "18133670041880787",
-      "url": "https://www.instagram.com/reel/DhKHEVchtzi/",
-      "contenedor": "18088527815466161"
-    }
-  },
-  {
-    "cuando": "2026-12-20T06:00:00+01:00",
-    "red": "facebook",
-    "tema": "Humor tostadora (v2, OK de Tono 10-dic)",
-    "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-qia6cm/humor-media/consejos_tostadora_v2.mp4",
-    "texto": "Para tostar pan, lo recomendable es una tostadora y no un motor de cohete de Starship 🚀 Más de 250 toneladas de empuje… y el propulsor lleva 33.\n\n🎬 ¿A dónde va ese cohete? Vídeo completo en nuestro canal de YouTube: A Saber\n\nFotos: SpaceX (CC0), Brandon De Young y Osunpokeh (CC BY-SA 4.0), vía Wikimedia Commons.\n\n#Starship #SpaceX #humor #datoscuriosos #sabíasque",
-    "metricool_id": 462550033,
-    "hecho": {
-      "cuando": "2026-12-20T05:05:45.415021+00:00",
-      "red": "facebook",
-      "id": "2617684182046729",
-      "url": "https://www.facebook.com/reel/2617684182046729",
-      "programado": null
-    }
-  },
-  {
-    "cuando": "2026-12-21T06:00:00+01:00",
-    "red": "instagram",
-    "tema": "Días cortos S1",
-    "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-m9em3e/dias-videos/dias_s1.mp4",
-    "texto": "Solsticio de invierno: el 21 de diciembre de 2026 es el día más corto del año. En Madrid, 9 h 17 min de Sol; en junio, más de 15 horas. La culpa es de la inclinación de la Tierra, unos 23,4 grados. 🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#solsticio #invierno #astronomía #ciencia #curiosidades",
-    "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-m9em3e/dias-videos/portada_dias_s1.jpg",
-    "hecho": {
-      "cuando": "2026-12-21T05:04:49.829503+00:00",
-      "red": "instagram",
-      "id": "18115338542101482",
-      "url": "https://www.instagram.com/reel/DhMrx5CB2os/",
-      "contenedor": "18088800062466161"
-    }
-  },
-  {
-    "cuando": "2026-12-21T06:00:00+01:00",
-    "red": "facebook",
-    "tema": "Días cortos S1",
-    "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-m9em3e/dias-videos/dias_s1.mp4",
-    "texto": "Solsticio de invierno: el 21 de diciembre de 2026 es el día más corto del año. En Madrid, 9 h 17 min de Sol; en junio, más de 15 horas. La culpa es de la inclinación de la Tierra, unos 23,4 grados. 🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#solsticio #invierno #astronomía #ciencia #curiosidades",
-    "hecho": {
-      "cuando": "2026-12-21T05:04:58.830804+00:00",
-      "red": "facebook",
-      "id": "1204348228604538",
-      "url": "https://www.facebook.com/reel/1204348228604538",
-      "programado": null
-    }
-  },
-  {
-    "cuando": "2026-12-22T06:00:00+01:00",
-    "red": "instagram",
-    "tema": "F1 S1",
-    "video_url": "https://static.metricool.com/planner/202611/8295261-file-15078785504714077639.mp4",
-    "texto": "Fórmula 1 2026: Verstappen llamó \"anticarreras\" a los coches nuevos y los comparó con el Mario Kart. El motivo: con el pie a fondo, pierden velocidad para recargar la batería.\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#F1 #Fórmula1 #Verstappen #motor #curiosidades",
-    "portada_url": "https://static.metricool.com/planner/202611/8295261-file-7454741315498079355.jpeg",
-    "metricool_id": 447264308,
-    "hecho": {
-      "cuando": "2026-12-22T05:05:01.954012+00:00",
-      "red": "instagram",
-      "id": "18465141661121956",
-      "url": "https://www.instagram.com/reel/DhPQmOghLbp/",
-      "contenedor": "18089044244466161"
-    }
-  },
-  {
-    "cuando": "2026-12-22T06:00:00+01:00",
-    "red": "facebook",
-    "tema": "F1 S1",
-    "video_url": "https://static.metricool.com/planner/202611/8295261-file-15078785504714077639.mp4",
-    "texto": "Fórmula 1 2026: Verstappen llamó \"anticarreras\" a los coches nuevos y los comparó con el Mario Kart. El motivo: con el pie a fondo, pierden velocidad para recargar la batería.\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#F1 #Fórmula1 #Verstappen #motor #curiosidades",
-    "metricool_id": 447264308,
-    "hecho": {
-      "cuando": "2026-12-22T05:05:13.872720+00:00",
-      "red": "facebook",
-      "id": "1167726929340815",
-      "url": "https://www.facebook.com/reel/1167726929340815",
-      "programado": null
-    }
-  },
-  {
-    "cuando": "2026-12-23T06:00:00+01:00",
-    "red": "instagram",
-    "tema": "Días cortos S2",
-    "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-m9em3e/dias-videos/dias_s2.mp4",
-    "texto": "El 3 de enero de 2027 la Tierra estará en su punto más cercano al Sol, a unos 147 millones de km, y aquí será pleno invierno. Las estaciones no vienen de la distancia, sino de la inclinación de la Tierra. ¿Quieres la explicación entera? Búscanos en YouTube como A Saber\n\n#invierno #Tierra #Sol #astronomía #sabíasque",
-    "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-m9em3e/dias-videos/portada_dias_s2.jpg"
-  },
-  {
-    "cuando": "2026-12-23T06:00:00+01:00",
-    "red": "facebook",
-    "tema": "Días cortos S2",
-    "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-m9em3e/dias-videos/dias_s2.mp4",
-    "texto": "El 3 de enero de 2027 la Tierra estará en su punto más cercano al Sol, a unos 147 millones de km, y aquí será pleno invierno. Las estaciones no vienen de la distancia, sino de la inclinación de la Tierra. ¿Quieres la explicación entera? Búscanos en YouTube como A Saber\n\n#invierno #Tierra #Sol #astronomía #sabíasque"
-  },
-  {
-    "cuando": "2026-12-24T06:00:00+01:00",
-    "red": "instagram",
-    "tema": "F1 S2",
-    "video_url": "https://static.metricool.com/planner/202611/8295261-file-811082781187005302.mp4",
-    "texto": "Fórmula 1 2027: la FIA aprobó el 23 de junio de 2026 pasar del 50/50 a 58 % gasolina y 42 % eléctrico. En 2028, 60/40.\n\n¿Quieres la historia entera? Búscanos en YouTube como A Saber\n\n#F1 #Fórmula1 #F12027 #motor #tecnología",
-    "portada_url": "https://static.metricool.com/planner/202611/8295261-file-3354685183788612244.jpeg",
-    "metricool_id": 447264320
-  },
-  {
-    "cuando": "2026-12-24T06:00:00+01:00",
-    "red": "facebook",
-    "tema": "F1 S2",
-    "video_url": "https://static.metricool.com/planner/202611/8295261-file-811082781187005302.mp4",
-    "texto": "Fórmula 1 2027: la FIA aprobó el 23 de junio de 2026 pasar del 50/50 a 58 % gasolina y 42 % eléctrico. En 2028, 60/40.\n\n¿Quieres la historia entera? Búscanos en YouTube como A Saber\n\n#F1 #Fórmula1 #F12027 #motor #tecnología",
-    "metricool_id": 447264320
-  },
-  {
-    "cuando": "2026-12-26T06:00:00+01:00",
-    "red": "instagram",
-    "tema": "F1 S3 super clipping",
-    "video_url": "https://static.metricool.com/planner/202611/8295261-file-4721471502265263407.mp4",
-    "texto": "Super clipping en la Fórmula 1: el coche recarga la batería al final de la recta aunque el piloto vaya a fondo. Por eso el motor cambia en 2027.\n\n#F1 #Fórmula1 #superclipping #motor #sabíasque",
-    "portada_url": "https://static.metricool.com/planner/202611/8295261-file-5207328873041832953.jpeg",
-    "metricool_id": 447265083
-  },
-  {
-    "cuando": "2026-12-26T06:00:00+01:00",
-    "red": "facebook",
-    "tema": "F1 S3 super clipping",
-    "video_url": "https://static.metricool.com/planner/202611/8295261-file-4721471502265263407.mp4",
-    "texto": "Super clipping en la Fórmula 1: el coche recarga la batería al final de la recta aunque el piloto vaya a fondo. Por eso el motor cambia en 2027.\n\n#F1 #Fórmula1 #superclipping #motor #sabíasque",
-    "metricool_id": 447265083
-  },
-  {
-    "cuando": "2026-12-27T06:00:00+01:00",
-    "red": "instagram",
-    "tema": "Días cortos S3",
-    "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-m9em3e/dias-videos/dias_s3.mp4",
-    "texto": "Noche polar: en Tromsø (Noruega) el Sol no sale, más o menos, del 27 de noviembre al 15 de enero. En Quito, el día dura unas 12 horas todo el año, y en Ushuaia el 21 de diciembre hay 17 h 20 min de Sol.\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#nochepolar #Noruega #astronomía #invierno #curiosidades",
-    "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-m9em3e/dias-videos/portada_dias_s3.jpg"
-  },
-  {
-    "cuando": "2026-12-27T06:00:00+01:00",
-    "red": "facebook",
-    "tema": "Días cortos S3",
-    "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-m9em3e/dias-videos/dias_s3.mp4",
-    "texto": "Noche polar: en Tromsø (Noruega) el Sol no sale, más o menos, del 27 de noviembre al 15 de enero. En Quito, el día dura unas 12 horas todo el año, y en Ushuaia el 21 de diciembre hay 17 h 20 min de Sol.\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#nochepolar #Noruega #astronomía #invierno #curiosidades"
-  },
-  {
-    "cuando": "2026-12-29T06:00:00+01:00",
-    "red": "instagram",
-    "tema": "MotoGP S1",
-    "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-xudyjd/motogp-media/motogp_s1.mp4",
-    "texto": "MotoGP 2027: adiós a las motos de 1000 cc. Su récord, 368,6 km/h (Jorge Martín, Mugello 2026). Desde 2027, motos de 850 cc, y el último campeón de las 1000, Marc Márquez, se retira.\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#MotoGP #MotoGP2027 #motos #MarcMarquez #curiosidades",
-    "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-xudyjd/motogp-media/portada_motogp_s1.jpg"
-  },
-  {
-    "cuando": "2026-12-29T06:00:00+01:00",
-    "red": "facebook",
-    "tema": "MotoGP S1",
-    "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-xudyjd/motogp-media/motogp_s1.mp4",
-    "texto": "MotoGP 2027: adiós a las motos de 1000 cc. Su récord, 368,6 km/h (Jorge Martín, Mugello 2026). Desde 2027, motos de 850 cc, y el último campeón de las 1000, Marc Márquez, se retira.\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#MotoGP #MotoGP2027 #motos #MarcMarquez #curiosidades"
-  },
-  {
-    "cuando": "2026-12-31T06:00:00+01:00",
-    "red": "instagram",
-    "tema": "MotoGP S2",
-    "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-xudyjd/motogp-media/motogp_s2.mp4",
-    "texto": "MotoGP 2027 prohíbe los sistemas para bajar la moto (holeshot): desde finales de 2018 las motos se agachan en la salida para no levantarse de delante.\n\n¿Quieres la historia entera? Búscanos en YouTube como A Saber\n\n#MotoGP #MotoGP2027 #holeshot #motos #sabíasque",
-    "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-xudyjd/motogp-media/portada_motogp_s2.jpg"
-  },
-  {
-    "cuando": "2026-12-31T06:00:00+01:00",
-    "red": "facebook",
-    "tema": "MotoGP S2",
-    "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-xudyjd/motogp-media/motogp_s2.mp4",
-    "texto": "MotoGP 2027 prohíbe los sistemas para bajar la moto (holeshot): desde finales de 2018 las motos se agachan en la salida para no levantarse de delante.\n\n¿Quieres la historia entera? Búscanos en YouTube como A Saber\n\n#MotoGP #MotoGP2027 #holeshot #motos #sabíasque"
-  },
-  {
-    "cuando": "2027-01-02T06:00:00+01:00",
-    "red": "instagram",
-    "tema": "MotoGP S3",
-    "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-xudyjd/motogp-media/motogp_s3.mp4",
-    "texto": "MotoGP 850 cc: en el primer test, el 1 de diciembre de 2026 en Valencia, Quartararo (Honda) marcó 1:29.271, casi un segundo y medio más lento que la pole de las 1000.\n\n#MotoGP #MotoGP2027 #Quartararo #Pirelli #motos",
-    "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-xudyjd/motogp-media/portada_motogp_s3.jpg"
-  },
-  {
-    "cuando": "2027-01-02T06:00:00+01:00",
-    "red": "facebook",
-    "tema": "MotoGP S3",
-    "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-xudyjd/motogp-media/motogp_s3.mp4",
-    "texto": "MotoGP 850 cc: en el primer test, el 1 de diciembre de 2026 en Valencia, Quartararo (Honda) marcó 1:29.271, casi un segundo y medio más lento que la pole de las 1000.\n\n#MotoGP #MotoGP2027 #Quartararo #Pirelli #motos"
-  },
-  {
-    "cuando": "2027-01-05T06:00:00+01:00",
-    "red": "instagram",
-    "tema": "Cargueros S1",
-    "video_url": "https://static.metricool.com/planner/202611/8295261-file-7878830155030756498.mp4",
-    "texto": "El NS Savannah, el primer carguero nuclear (1962), gastó unos 74 kilos de uranio donde un barco normal habría quemado casi 110 millones de litros de combustible. Y aun así fue un fracaso. 🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#barcosnucleares #energíanuclear #barcos #curiosidades #historia",
-    "portada_url": "https://static.metricool.com/planner/202611/8295261-file-1950177540292161325.jpeg",
-    "metricool_id": 447265460
-  },
-  {
-    "cuando": "2027-01-05T06:00:00+01:00",
-    "red": "facebook",
-    "tema": "Cargueros S1",
-    "video_url": "https://static.metricool.com/planner/202611/8295261-file-7878830155030756498.mp4",
-    "texto": "El NS Savannah, el primer carguero nuclear (1962), gastó unos 74 kilos de uranio donde un barco normal habría quemado casi 110 millones de litros de combustible. Y aun así fue un fracaso. 🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#barcosnucleares #energíanuclear #barcos #curiosidades #historia",
-    "metricool_id": 447265460
-  },
-  {
-    "cuando": "2027-01-07T06:00:00+01:00",
-    "red": "instagram",
-    "tema": "Cargueros S2",
-    "video_url": "https://static.metricool.com/planner/202611/8295261-file-3619470571827707964.mp4",
-    "texto": "El 1 de septiembre de 1974, el Mutsu japonés dejó escapar algo de radiación en su primera prueba. Los pescadores no le dejaron volver a puerto durante más de 50 días. ¿Quieres la historia entera? Búscanos en YouTube como A Saber\n\n#barcosnucleares #energíanuclear #Japón #historia #curiosidades",
-    "portada_url": "https://static.metricool.com/planner/202611/8295261-file-9989386777669455979.jpeg",
-    "metricool_id": 447265470
-  },
-  {
-    "cuando": "2027-01-07T06:00:00+01:00",
-    "red": "facebook",
-    "tema": "Cargueros S2",
-    "video_url": "https://static.metricool.com/planner/202611/8295261-file-3619470571827707964.mp4",
-    "texto": "El 1 de septiembre de 1974, el Mutsu japonés dejó escapar algo de radiación en su primera prueba. Los pescadores no le dejaron volver a puerto durante más de 50 días. ¿Quieres la historia entera? Búscanos en YouTube como A Saber\n\n#barcosnucleares #energíanuclear #Japón #historia #curiosidades",
-    "metricool_id": 447265470
-  },
-  {
-    "cuando": "2027-01-12T06:00:00+01:00",
-    "red": "instagram",
-    "tema": "Bluetooth S1",
-    "video_url": "https://static.metricool.com/planner/202611/8295261-file-8890292196185485495.mp4",
-    "texto": "Hablar sin internet de móvil a móvil: el 8 de septiembre de 2025, Bitchat tuvo casi 50.000 descargas en Nepal en un solo día. Así funcionan las apps de mensajes por Bluetooth, y su gran pega.\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#Bluetooth #sininternet #tecnología #móvil #curiosidades",
-    "portada_url": "https://static.metricool.com/planner/202611/8295261-file-13119721617550301723.jpeg",
-    "metricool_id": 447265478
-  },
-  {
-    "cuando": "2027-01-12T06:00:00+01:00",
-    "red": "facebook",
-    "tema": "Bluetooth S1",
-    "video_url": "https://static.metricool.com/planner/202611/8295261-file-8890292196185485495.mp4",
-    "texto": "Hablar sin internet de móvil a móvil: el 8 de septiembre de 2025, Bitchat tuvo casi 50.000 descargas en Nepal en un solo día. Así funcionan las apps de mensajes por Bluetooth, y su gran pega.\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#Bluetooth #sininternet #tecnología #móvil #curiosidades",
-    "metricool_id": 447265478
-  },
-  {
-    "cuando": "2027-01-14T06:00:00+01:00",
-    "red": "instagram",
-    "tema": "Bluetooth S2",
-    "video_url": "https://static.metricool.com/planner/202611/8295261-file-12783656755517363681.mp4",
-    "texto": "Cobertura móvil en un apagón: el Gobierno anunció en junio de 2026 que obligará a mantener al menos 4 horas. Por qué se cayó el móvil el 28 de abril de 2025 y qué apps funcionan sin internet.\n\n¿Quieres la historia entera? Búscanos en YouTube como A Saber\n\n#apagón #apagónEspaña #móvil #sininternet #España",
-    "portada_url": "https://static.metricool.com/planner/202611/8295261-file-5637460167173756638.jpeg",
-    "metricool_id": 447265492
-  },
-  {
-    "cuando": "2027-01-14T06:00:00+01:00",
-    "red": "facebook",
-    "tema": "Bluetooth S2",
-    "video_url": "https://static.metricool.com/planner/202611/8295261-file-12783656755517363681.mp4",
-    "texto": "Cobertura móvil en un apagón: el Gobierno anunció en junio de 2026 que obligará a mantener al menos 4 horas. Por qué se cayó el móvil el 28 de abril de 2025 y qué apps funcionan sin internet.\n\n¿Quieres la historia entera? Búscanos en YouTube como A Saber\n\n#apagón #apagónEspaña #móvil #sininternet #España",
-    "metricool_id": 447265492
-  },
-  {
-    "cuando": "2027-01-19T06:00:00+01:00",
-    "red": "instagram",
-    "tema": "Flipper S1",
-    "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-fc7aa2/tmp-flipper/flipper_s1.mp4",
-    "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-fc7aa2/tmp-flipper/portada_s1.jpg",
-    "texto": "Flipper Zero: en febrero de 2024 Canadá quiso prohibirlo para frenar los robos de coches. Pero los coches modernos usan códigos que cambian, y un mes después rectificó. ¿Tú lo prohibirías?\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#FlipperZero #ciberseguridad #hacker #tecnología #curiosidades"
-  },
-  {
-    "cuando": "2027-01-19T06:00:00+01:00",
-    "red": "facebook",
-    "tema": "Flipper S1",
-    "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-fc7aa2/tmp-flipper/flipper_s1.mp4",
-    "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-fc7aa2/tmp-flipper/portada_s1.jpg",
-    "texto": "Flipper Zero: en febrero de 2024 Canadá quiso prohibirlo para frenar los robos de coches. Pero los coches modernos usan códigos que cambian, y un mes después rectificó. ¿Tú lo prohibirías?\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#FlipperZero #ciberseguridad #hacker #tecnología #curiosidades"
-  },
-  {
-    "cuando": "2027-01-21T06:00:00+01:00",
-    "red": "instagram",
-    "tema": "Flipper S2",
-    "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-fc7aa2/tmp-flipper/flipper_s2.mp4",
-    "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-fc7aa2/tmp-flipper/portada_s2.jpg",
-    "texto": "Flipper Zero e iPhone: en 2023, un programa modificado llenaba los iPhone de ventanas emergentes hasta bloquearlos. Apple lo arregló con iOS 17.2. ¿Tienes el móvil actualizado?\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#FlipperZero #ciberseguridad #hacker #tecnología #curiosidades"
-  },
-  {
-    "cuando": "2027-01-21T06:00:00+01:00",
-    "red": "facebook",
-    "tema": "Flipper S2",
-    "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-fc7aa2/tmp-flipper/flipper_s2.mp4",
-    "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-fc7aa2/tmp-flipper/portada_s2.jpg",
-    "texto": "Flipper Zero e iPhone: en 2023, un programa modificado llenaba los iPhone de ventanas emergentes hasta bloquearlos. Apple lo arregló con iOS 17.2. ¿Tienes el móvil actualizado?\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#FlipperZero #ciberseguridad #hacker #tecnología #curiosidades"
-  },
-  {
-    "cuando": "2027-01-23T06:00:00+01:00",
-    "red": "instagram",
-    "tema": "Flipper S3",
-    "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-fc7aa2/tmp-flipper/flipper_s3.mp4",
-    "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-fc7aa2/tmp-flipper/portada_s3.jpg",
-    "texto": "Flipper Zero y tu tarjeta del banco: puede leer el número y la caducidad, lo mismo que va impreso, pero no el código de seguridad, el PIN ni las claves del chip. No sirve para pagar. ¿Lo sabías?\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#FlipperZero #ciberseguridad #hacker #tecnología #curiosidades"
-  },
-  {
-    "cuando": "2027-01-23T06:00:00+01:00",
-    "red": "facebook",
-    "tema": "Flipper S3",
-    "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-fc7aa2/tmp-flipper/flipper_s3.mp4",
-    "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-fc7aa2/tmp-flipper/portada_s3.jpg",
-    "texto": "Flipper Zero y tu tarjeta del banco: puede leer el número y la caducidad, lo mismo que va impreso, pero no el código de seguridad, el PIN ni las claves del chip. No sirve para pagar. ¿Lo sabías?\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#FlipperZero #ciberseguridad #hacker #tecnología #curiosidades"
-  },
-  {
-    "cuando": "2027-02-09T06:00:00+01:00",
-    "red": "instagram",
-    "tema": "Neumáticos S1",
-    "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-54s2vd/neum-media/neumaticos_s1.mp4",
-    "texto": "Neumáticos para coches eléctricos: el Audi A3 TFSI e híbrido enchufable pesa 1.675 kg, 275 más que el A3 de gasolina, y lleva la misma rueda, 225/40 R18. Por eso existen las ruedas HL, de carga alta, que aguantan más peso a la misma presión. 🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#cocheselectricos #neumaticos #Audi #coches #curiosidades",
-    "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-54s2vd/neum-media/portada_neumaticos_s1.jpg"
-  },
-  {
-    "cuando": "2027-02-09T06:00:00+01:00",
-    "red": "facebook",
-    "tema": "Neumáticos S1",
-    "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-54s2vd/neum-media/neumaticos_s1.mp4",
-    "texto": "Neumáticos para coches eléctricos: el Audi A3 TFSI e híbrido enchufable pesa 1.675 kg, 275 más que el A3 de gasolina, y lleva la misma rueda, 225/40 R18. Por eso existen las ruedas HL, de carga alta, que aguantan más peso a la misma presión. 🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#cocheselectricos #neumaticos #Audi #coches #curiosidades"
-  },
-  {
-    "cuando": "2027-02-11T06:00:00+01:00",
-    "red": "instagram",
-    "tema": "Neumáticos S2",
-    "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-54s2vd/neum-media/neumaticos_s2.mp4",
-    "texto": "Neumáticos y autonomía: según el laboratorio Oak Ridge (2024), las ruedas de recambio tienen de media una quinta parte más de resistencia a la rodadura que las de fábrica, y un eléctrico puede perder entre un 2 y un 14 % de autonomía en carretera. ¿Quieres la historia entera? Búscanos en YouTube como A Saber\n\n#cocheselectricos #neumaticos #autonomia #coches #sabíasque",
-    "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-54s2vd/neum-media/portada_neumaticos_s2.jpg"
-  },
-  {
-    "cuando": "2027-02-11T06:00:00+01:00",
-    "red": "facebook",
-    "tema": "Neumáticos S2",
-    "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-54s2vd/neum-media/neumaticos_s2.mp4",
-    "texto": "Neumáticos y autonomía: según el laboratorio Oak Ridge (2024), las ruedas de recambio tienen de media una quinta parte más de resistencia a la rodadura que las de fábrica, y un eléctrico puede perder entre un 2 y un 14 % de autonomía en carretera. ¿Quieres la historia entera? Búscanos en YouTube como A Saber\n\n#cocheselectricos #neumaticos #autonomia #coches #sabíasque"
-  },
-  {
-    "cuando": "2027-02-13T06:00:00+01:00",
-    "red": "instagram",
-    "tema": "Neumáticos S3",
-    "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-54s2vd/neum-media/neumaticos_s3.mp4",
-    "texto": "Neumáticos con espuma: en un eléctrico lo que más suena son las ruedas. El aire de dentro vibra como un tambor, un zumbido de unos 200 hercios, y un anillo de espuma lo apaga: Tesla dice que 6 decibelios; Hankook, hasta 9.\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#cocheselectricos #neumaticos #Tesla #coches #curiosidades",
-    "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-54s2vd/neum-media/portada_neumaticos_s3.jpg"
-  },
-  {
-    "cuando": "2027-02-13T06:00:00+01:00",
-    "red": "facebook",
-    "tema": "Neumáticos S3",
-    "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-54s2vd/neum-media/neumaticos_s3.mp4",
-    "texto": "Neumáticos con espuma: en un eléctrico lo que más suena son las ruedas. El aire de dentro vibra como un tambor, un zumbido de unos 200 hercios, y un anillo de espuma lo apaga: Tesla dice que 6 decibelios; Hankook, hasta 9.\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#cocheselectricos #neumaticos #Tesla #coches #curiosidades"
+  "metricool_nota": "pasado a borrador en Metricool el 5-dic (no publica alli)"
+ },
+ {
+  "cuando": "2026-12-06T06:00:00+01:00",
+  "red": "facebook",
+  "tema": "cascos S2 (cabras)",
+  "video_url": "https://static.metricool.com/planner/202611/8295261-file-2846819744127090867.mp4",
+  "texto": "Hay cabras que acaban pastando de rodillas por las pezuñas sin cortar. Cortarlas evita que atrapen barro y estiércol y cojeen por el pedero. Así se hace, y por qué se para al ver el rosa.\n\n¿Quieres la historia entera? Búscanos en YouTube como A Saber\n\n#cabras #granja #pezuñas #animales #curiosidades",
+  "hecho": {
+   "cuando": "2026-12-06T23:23:06.368923+00:00",
+   "red": "facebook",
+   "id": "1580564800502490",
+   "url": "https://www.facebook.com/reel/1580564800502490",
+   "programado": null
   }
+ },
+ {
+  "cuando": "2026-12-11T06:00:00+01:00",
+  "red": "instagram",
+  "tema": "El Niño S2",
+  "video_url": "https://static.metricool.com/planner/202611/8295261-file-15822447478250230813.mp4",
+  "texto": "El Niño 2026 viene muy fuerte: la OMM prevé hasta +3,8 °C en el Pacífico ecuatorial en diciembre, y seguirá hasta febrero.\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#ElNiño #clima #océano #ciencia #sabíasque",
+  "portada_url": "https://static.metricool.com/planner/202611/8295261-file-6129850234512335325.jpeg",
+  "metricool_id": 453741161,
+  "hecho": {
+   "cuando": "2026-12-11T05:06:33.675813+00:00",
+   "red": "instagram",
+   "id": "17998792347065398",
+   "url": "https://www.instagram.com/reel/Dgy8BxgCwAG/",
+   "contenedor": "18085642292466161"
+  }
+ },
+ {
+  "cuando": "2026-12-12T06:00:00+01:00",
+  "red": "instagram",
+  "tema": "ES-Alert S3",
+  "video_url": "https://static.metricool.com/planner/202611/8295261-file-2950532692561465492.mp4",
+  "texto": "ES-Alert suena aunque tengas el móvil en silencio o en No molestar, y la Alerta de Protección Civil no se puede desactivar. Te contamos por qué y qué móviles la reciben.\n\n#ESAlert #móvil #protecciónCivil #emergencias #sabíasque",
+  "portada_url": "https://static.metricool.com/planner/202611/8295261-file-11542611966516579930.jpeg",
+  "metricool_id": 447264996,
+  "hecho": {
+   "cuando": "2026-12-12T05:05:02.092808+00:00",
+   "red": "instagram",
+   "id": "18083015825750110",
+   "url": "https://www.instagram.com/reel/Dg1gp7nhnlX/",
+   "contenedor": "18085943900466161"
+  }
+ },
+ {
+  "cuando": "2026-12-12T06:00:00+01:00",
+  "red": "facebook",
+  "tema": "ES-Alert S3",
+  "video_url": "https://static.metricool.com/planner/202611/8295261-file-2950532692561465492.mp4",
+  "texto": "ES-Alert suena aunque tengas el móvil en silencio o en No molestar, y la Alerta de Protección Civil no se puede desactivar. Te contamos por qué y qué móviles la reciben.\n\n#ESAlert #móvil #protecciónCivil #emergencias #sabíasque",
+  "metricool_id": 447264996,
+  "hecho": {
+   "cuando": "2026-12-12T05:05:12.037657+00:00",
+   "red": "facebook",
+   "id": "1691841612735783",
+   "url": "https://www.facebook.com/reel/1691841612735783",
+   "programado": null
+  }
+ },
+ {
+  "cuando": "2026-12-13T06:00:00+01:00",
+  "red": "instagram",
+  "tema": "Gemínidas",
+  "video_url": "https://static.metricool.com/planner/202611/8295261-file-7733257516012101419.mp4",
+  "texto": "Las Gemínidas 2026 alcanzan su máximo la noche del domingo 13 al lunes 14 de diciembre de 2026: hasta 120 estrellas fugaces por hora con cielo oscuro. Te contamos a qué hora mirar desde España y Latinoamérica y por qué esta lluvia de estrellas viene de un asteroide.\n\n#Gemínidas #lluviadeestrellas #astronomía #espacio #cielo",
+  "portada_url": "https://static.metricool.com/planner/202611/8295261-file-2156512785132905515.jpeg",
+  "metricool_id": 447265015,
+  "hecho": {
+   "cuando": "2026-12-13T14:05:24.213890+00:00",
+   "red": "instagram",
+   "id": "18378473866244878",
+   "url": "https://www.instagram.com/reel/Dg5DPcmhcN3/",
+   "contenedor": "18086368064466161"
+  }
+ },
+ {
+  "cuando": "2026-12-13T06:00:00+01:00",
+  "red": "facebook",
+  "tema": "Gemínidas",
+  "video_url": "https://static.metricool.com/planner/202611/8295261-file-7733257516012101419.mp4",
+  "texto": "Las Gemínidas 2026 alcanzan su máximo la noche del domingo 13 al lunes 14 de diciembre de 2026: hasta 120 estrellas fugaces por hora con cielo oscuro. Te contamos a qué hora mirar desde España y Latinoamérica y por qué esta lluvia de estrellas viene de un asteroide.\n\n#Gemínidas #lluviadeestrellas #astronomía #espacio #cielo",
+  "metricool_id": 447265015,
+  "hecho": {
+   "cuando": "2026-12-13T14:05:35.127013+00:00",
+   "red": "facebook",
+   "id": "2263885214530885",
+   "url": "https://www.facebook.com/reel/2263885214530885",
+   "programado": null
+  }
+ },
+ {
+  "cuando": "2026-12-15T06:00:00+01:00",
+  "red": "instagram",
+  "tema": "Lotería S1",
+  "video_url": "https://static.metricool.com/planner/202611/8295261-file-6792286751822881250.mp4",
+  "texto": "Lotería de Navidad: un décimo tiene una posibilidad entre 100.000 de llevarse el Gordo. Y de cada 20 € que juegas, de media vuelven 14.\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#LoteríadeNavidad #ElGordo #lotería #matemáticas #curiosidades",
+  "portada_url": "https://static.metricool.com/planner/202611/8295261-file-1387203346126482763.jpeg",
+  "metricool_id": 447264271,
+  "hecho": {
+   "via": "metricool",
+   "metricool_id": 468887772,
+   "cuando": "2026-12-15T09:00:00+01:00",
+   "nota": "Token bloqueado por control de seguridad de Facebook; sale por Metricool"
+  }
+ },
+ {
+  "cuando": "2026-12-15T06:00:00+01:00",
+  "red": "facebook",
+  "tema": "Lotería S1",
+  "video_url": "https://static.metricool.com/planner/202611/8295261-file-6792286751822881250.mp4",
+  "texto": "Lotería de Navidad: un décimo tiene una posibilidad entre 100.000 de llevarse el Gordo. Y de cada 20 € que juegas, de media vuelven 14.\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#LoteríadeNavidad #ElGordo #lotería #matemáticas #curiosidades",
+  "metricool_id": 447264271,
+  "hecho": {
+   "cuando": "2026-12-15T08:02:45.617927+00:00",
+   "red": "facebook",
+   "id": "1190294090193817",
+   "url": "https://www.facebook.com/reel/1190294090193817",
+   "programado": null
+  },
+  "duplicado": {
+   "red": "facebook",
+   "id": "1038842062596489",
+   "url": "https://www.facebook.com/reel/1038842062596489",
+   "nota": "publicado 2 veces el 15-dic; duplicado BORRADO 15-dic 9:06 con OK de Tono"
+  }
+ },
+ {
+  "cuando": "2026-12-16T06:00:00+01:00",
+  "red": "instagram",
+  "tema": "Mercurio S2",
+  "video_url": "https://static.metricool.com/planner/202611/8295261-file-2639070868904332907.mp4",
+  "texto": "A 635 km de Mercurio, un fallo de software apagó el motor de BepiColombo en pleno frenazo. Esto es lo que pasó el 21 de noviembre de 2026.\n\n¿Quieres la historia entera? Búscanos en YouTube como A Saber\n\n#mercurio #bepicolombo #esa #espacio #ciencia",
+  "portada_url": "https://static.metricool.com/planner/202611/8295261-file-13464849055590437540.jpeg",
+  "metricool_id": 447264616,
+  "hecho": {
+   "cuando": "2026-12-16T05:05:37.727230+00:00",
+   "red": "instagram",
+   "id": "18002669613109010",
+   "url": "https://www.instagram.com/reel/Dg_z5RnT2e3/",
+   "contenedor": "18087236525466161"
+  }
+ },
+ {
+  "cuando": "2026-12-17T06:00:00+01:00",
+  "red": "instagram",
+  "tema": "Lotería S2",
+  "video_url": "https://static.metricool.com/planner/202611/8295261-file-5915722887637681962.mp4",
+  "texto": "Si te toca el Gordo de la Lotería de Navidad, Hacienda se queda 72.000 € de los 400.000 del décimo. Los primeros 40.000 € no pagan.\n\n¿Quieres la historia entera? Búscanos en YouTube como A Saber\n\n#LoteríadeNavidad #ElGordo #Hacienda #dinero #España",
+  "portada_url": "https://static.metricool.com/planner/202611/8295261-file-7074773032114369027.jpeg",
+  "metricool_id": 447264286,
+  "hecho": {
+   "cuando": "2026-12-17T05:04:44.230490+00:00",
+   "red": "instagram",
+   "id": "18142381825635143",
+   "url": "https://www.instagram.com/reel/DhCYlqUhDgt/",
+   "contenedor": "18087560366466161"
+  }
+ },
+ {
+  "cuando": "2026-12-17T06:00:00+01:00",
+  "red": "facebook",
+  "tema": "Lotería S2",
+  "video_url": "https://static.metricool.com/planner/202611/8295261-file-5915722887637681962.mp4",
+  "texto": "Si te toca el Gordo de la Lotería de Navidad, Hacienda se queda 72.000 € de los 400.000 del décimo. Los primeros 40.000 € no pagan.\n\n¿Quieres la historia entera? Búscanos en YouTube como A Saber\n\n#LoteríadeNavidad #ElGordo #Hacienda #dinero #España",
+  "metricool_id": 447264286,
+  "hecho": {
+   "cuando": "2026-12-17T05:04:55.608578+00:00",
+   "red": "facebook",
+   "id": "1217389790716559",
+   "url": "https://www.facebook.com/reel/1217389790716559",
+   "programado": null
+  }
+ },
+ {
+  "cuando": "2026-12-18T06:00:00+01:00",
+  "red": "instagram",
+  "tema": "Tesla FSD S2",
+  "video_url": "https://static.metricool.com/planner/202611/8295261-file-4047192002562154483.mp4",
+  "texto": "Tesla dice que su FSD v15 gestiona 25 veces mejor las situaciones críticas. El problema: no ha publicado los datos.\n\n¿Quieres la historia entera? Búscanos en YouTube como A Saber\n\n#tesla #FSD #conducciónautónoma #coches #tecnología",
+  "portada_url": "https://static.metricool.com/planner/202611/8295261-file-10565829538626827330.jpeg",
+  "metricool_id": 453741189,
+  "nota": "Movido del 14-dic (no salió)",
+  "hecho": {
+   "cuando": "2026-12-15T08:05:01.206366+00:00",
+   "red": "instagram",
+   "id": "18139831166498181",
+   "url": "https://www.instagram.com/reel/Dg9jnfoBTYG/",
+   "contenedor": "18086944496466161",
+   "nota": "Publicado a mano el 15-dic 9:04 con OK de Tono (2.º Reel del día)"
+  }
+ },
+ {
+  "cuando": "2026-12-19T06:00:00+01:00",
+  "red": "instagram",
+  "tema": "Lotería S3 bombos",
+  "video_url": "https://static.metricool.com/planner/202611/8295261-file-16346668507809922076.mp4",
+  "texto": "Los bombos de la Lotería de Navidad: el grande pesa 850 kg y lleva 100.000 bolas de madera de boj de 3 gramos cada una.\n\n#LoteríadeNavidad #ElGordo #sorteo #sabíasque #España",
+  "portada_url": "https://static.metricool.com/planner/202611/8295261-file-1548760823685061037.jpeg",
+  "metricool_id": 447265054,
+  "hecho": {
+   "cuando": "2026-12-19T05:06:52.121045+00:00",
+   "red": "instagram",
+   "id": "18031873247946232",
+   "url": "https://www.instagram.com/reel/DhHiZG8Tis0/",
+   "contenedor": "18088201634466161"
+  }
+ },
+ {
+  "cuando": "2026-12-19T06:00:00+01:00",
+  "red": "facebook",
+  "tema": "Lotería S3 bombos",
+  "video_url": "https://static.metricool.com/planner/202611/8295261-file-16346668507809922076.mp4",
+  "texto": "Los bombos de la Lotería de Navidad: el grande pesa 850 kg y lleva 100.000 bolas de madera de boj de 3 gramos cada una.\n\n#LoteríadeNavidad #ElGordo #sorteo #sabíasque #España",
+  "metricool_id": 447265054,
+  "hecho": {
+   "cuando": "2026-12-19T05:07:03.967384+00:00",
+   "red": "facebook",
+   "id": "1207056498334986",
+   "url": "https://www.facebook.com/reel/1207056498334986",
+   "programado": null
+  }
+ },
+ {
+  "cuando": "2026-12-20T06:00:00+01:00",
+  "red": "instagram",
+  "tema": "Humor tostadora (v2, OK de Tono 10-dic)",
+  "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-qia6cm/humor-media/consejos_tostadora_v2.mp4",
+  "texto": "Para tostar pan, lo recomendable es una tostadora y no un motor de cohete de Starship 🚀 Más de 250 toneladas de empuje… y el propulsor lleva 33.\n\n🎬 ¿A dónde va ese cohete? Vídeo completo en nuestro canal de YouTube: A Saber\n\nFotos: SpaceX (CC0), Brandon De Young y Osunpokeh (CC BY-SA 4.0), vía Wikimedia Commons.\n\n#Starship #SpaceX #humor #datoscuriosos #sabíasque",
+  "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-qia6cm/humor-media/portada_tostadora_v2.jpg",
+  "metricool_id": 462550033,
+  "hecho": {
+   "cuando": "2026-12-20T05:05:33.657058+00:00",
+   "red": "instagram",
+   "id": "18133670041880787",
+   "url": "https://www.instagram.com/reel/DhKHEVchtzi/",
+   "contenedor": "18088527815466161"
+  }
+ },
+ {
+  "cuando": "2026-12-20T06:00:00+01:00",
+  "red": "facebook",
+  "tema": "Humor tostadora (v2, OK de Tono 10-dic)",
+  "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-qia6cm/humor-media/consejos_tostadora_v2.mp4",
+  "texto": "Para tostar pan, lo recomendable es una tostadora y no un motor de cohete de Starship 🚀 Más de 250 toneladas de empuje… y el propulsor lleva 33.\n\n🎬 ¿A dónde va ese cohete? Vídeo completo en nuestro canal de YouTube: A Saber\n\nFotos: SpaceX (CC0), Brandon De Young y Osunpokeh (CC BY-SA 4.0), vía Wikimedia Commons.\n\n#Starship #SpaceX #humor #datoscuriosos #sabíasque",
+  "metricool_id": 462550033,
+  "hecho": {
+   "cuando": "2026-12-20T05:05:45.415021+00:00",
+   "red": "facebook",
+   "id": "2617684182046729",
+   "url": "https://www.facebook.com/reel/2617684182046729",
+   "programado": null
+  }
+ },
+ {
+  "cuando": "2026-12-21T06:00:00+01:00",
+  "red": "instagram",
+  "tema": "Días cortos S1",
+  "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-m9em3e/dias-videos/dias_s1.mp4",
+  "texto": "Solsticio de invierno: el 21 de diciembre de 2026 es el día más corto del año. En Madrid, 9 h 17 min de Sol; en junio, más de 15 horas. La culpa es de la inclinación de la Tierra, unos 23,4 grados. 🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#solsticio #invierno #astronomía #ciencia #curiosidades",
+  "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-m9em3e/dias-videos/portada_dias_s1.jpg",
+  "hecho": {
+   "cuando": "2026-12-21T05:04:49.829503+00:00",
+   "red": "instagram",
+   "id": "18115338542101482",
+   "url": "https://www.instagram.com/reel/DhMrx5CB2os/",
+   "contenedor": "18088800062466161"
+  }
+ },
+ {
+  "cuando": "2026-12-21T06:00:00+01:00",
+  "red": "facebook",
+  "tema": "Días cortos S1",
+  "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-m9em3e/dias-videos/dias_s1.mp4",
+  "texto": "Solsticio de invierno: el 21 de diciembre de 2026 es el día más corto del año. En Madrid, 9 h 17 min de Sol; en junio, más de 15 horas. La culpa es de la inclinación de la Tierra, unos 23,4 grados. 🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#solsticio #invierno #astronomía #ciencia #curiosidades",
+  "hecho": {
+   "cuando": "2026-12-21T05:04:58.830804+00:00",
+   "red": "facebook",
+   "id": "1204348228604538",
+   "url": "https://www.facebook.com/reel/1204348228604538",
+   "programado": null
+  }
+ },
+ {
+  "cuando": "2026-12-22T06:00:00+01:00",
+  "red": "instagram",
+  "tema": "F1 S1",
+  "video_url": "https://static.metricool.com/planner/202611/8295261-file-15078785504714077639.mp4",
+  "texto": "Fórmula 1 2026: Verstappen llamó \"anticarreras\" a los coches nuevos y los comparó con el Mario Kart. El motivo: con el pie a fondo, pierden velocidad para recargar la batería.\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#F1 #Fórmula1 #Verstappen #motor #curiosidades",
+  "portada_url": "https://static.metricool.com/planner/202611/8295261-file-7454741315498079355.jpeg",
+  "metricool_id": 447264308,
+  "hecho": {
+   "cuando": "2026-12-22T05:05:01.954012+00:00",
+   "red": "instagram",
+   "id": "18465141661121956",
+   "url": "https://www.instagram.com/reel/DhPQmOghLbp/",
+   "contenedor": "18089044244466161"
+  }
+ },
+ {
+  "cuando": "2026-12-22T06:00:00+01:00",
+  "red": "facebook",
+  "tema": "F1 S1",
+  "video_url": "https://static.metricool.com/planner/202611/8295261-file-15078785504714077639.mp4",
+  "texto": "Fórmula 1 2026: Verstappen llamó \"anticarreras\" a los coches nuevos y los comparó con el Mario Kart. El motivo: con el pie a fondo, pierden velocidad para recargar la batería.\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#F1 #Fórmula1 #Verstappen #motor #curiosidades",
+  "metricool_id": 447264308,
+  "hecho": {
+   "cuando": "2026-12-22T05:05:13.872720+00:00",
+   "red": "facebook",
+   "id": "1167726929340815",
+   "url": "https://www.facebook.com/reel/1167726929340815",
+   "programado": null
+  }
+ },
+ {
+  "cuando": "2026-12-23T06:00:00+01:00",
+  "red": "instagram",
+  "tema": "Días cortos S2",
+  "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-m9em3e/dias-videos/dias_s2.mp4",
+  "texto": "El 3 de enero de 2027 la Tierra estará en su punto más cercano al Sol, a unos 147 millones de km, y aquí será pleno invierno. Las estaciones no vienen de la distancia, sino de la inclinación de la Tierra. ¿Quieres la explicación entera? Búscanos en YouTube como A Saber\n\n#invierno #Tierra #Sol #astronomía #sabíasque",
+  "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-m9em3e/dias-videos/portada_dias_s2.jpg"
+ },
+ {
+  "cuando": "2026-12-23T06:00:00+01:00",
+  "red": "facebook",
+  "tema": "Días cortos S2",
+  "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-m9em3e/dias-videos/dias_s2.mp4",
+  "texto": "El 3 de enero de 2027 la Tierra estará en su punto más cercano al Sol, a unos 147 millones de km, y aquí será pleno invierno. Las estaciones no vienen de la distancia, sino de la inclinación de la Tierra. ¿Quieres la explicación entera? Búscanos en YouTube como A Saber\n\n#invierno #Tierra #Sol #astronomía #sabíasque"
+ },
+ {
+  "cuando": "2026-12-24T06:00:00+01:00",
+  "red": "instagram",
+  "tema": "F1 S2",
+  "video_url": "https://static.metricool.com/planner/202611/8295261-file-811082781187005302.mp4",
+  "texto": "Fórmula 1 2027: la FIA aprobó el 23 de junio de 2026 pasar del 50/50 a 58 % gasolina y 42 % eléctrico. En 2028, 60/40.\n\n¿Quieres la historia entera? Búscanos en YouTube como A Saber\n\n#F1 #Fórmula1 #F12027 #motor #tecnología",
+  "portada_url": "https://static.metricool.com/planner/202611/8295261-file-3354685183788612244.jpeg",
+  "metricool_id": 447264320
+ },
+ {
+  "cuando": "2026-12-24T06:00:00+01:00",
+  "red": "facebook",
+  "tema": "F1 S2",
+  "video_url": "https://static.metricool.com/planner/202611/8295261-file-811082781187005302.mp4",
+  "texto": "Fórmula 1 2027: la FIA aprobó el 23 de junio de 2026 pasar del 50/50 a 58 % gasolina y 42 % eléctrico. En 2028, 60/40.\n\n¿Quieres la historia entera? Búscanos en YouTube como A Saber\n\n#F1 #Fórmula1 #F12027 #motor #tecnología",
+  "metricool_id": 447264320
+ },
+ {
+  "cuando": "2026-12-25T06:00:00+01:00",
+  "red": "instagram",
+  "tema": "Ascensor Otis (prueba estilo historia)",
+  "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-6fx7k1/tmp-ascensor/ascensor_short.mp4",
+  "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-6fx7k1/tmp-ascensor/portada.jpg",
+  "texto": "En 1854, en Nueva York, Elisha Otis se subió a una plataforma y cortaron la cuerda. No cayó: unos ganchos saltaron y se clavaron en los dientes de los raíles. Así nació el freno del ascensor. ¿Lo sabías?\n\n🎬 Más vídeos en nuestro canal de YouTube: A Saber\n\n#ascensor #inventos #comofunciona #historia #curiosidades"
+ },
+ {
+  "cuando": "2026-12-25T06:00:00+01:00",
+  "red": "facebook",
+  "tema": "Ascensor Otis (prueba estilo historia)",
+  "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-6fx7k1/tmp-ascensor/ascensor_short.mp4",
+  "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-6fx7k1/tmp-ascensor/portada.jpg",
+  "texto": "En 1854, en Nueva York, Elisha Otis se subió a una plataforma y cortaron la cuerda. No cayó: unos ganchos saltaron y se clavaron en los dientes de los raíles. Así nació el freno del ascensor. ¿Lo sabías?\n\n🎬 Más vídeos en nuestro canal de YouTube: A Saber\n\n#ascensor #inventos #comofunciona #historia #curiosidades"
+ },
+ {
+  "cuando": "2026-12-26T06:00:00+01:00",
+  "red": "instagram",
+  "tema": "F1 S3 super clipping",
+  "video_url": "https://static.metricool.com/planner/202611/8295261-file-4721471502265263407.mp4",
+  "texto": "Super clipping en la Fórmula 1: el coche recarga la batería al final de la recta aunque el piloto vaya a fondo. Por eso el motor cambia en 2027.\n\n#F1 #Fórmula1 #superclipping #motor #sabíasque",
+  "portada_url": "https://static.metricool.com/planner/202611/8295261-file-5207328873041832953.jpeg",
+  "metricool_id": 447265083
+ },
+ {
+  "cuando": "2026-12-26T06:00:00+01:00",
+  "red": "facebook",
+  "tema": "F1 S3 super clipping",
+  "video_url": "https://static.metricool.com/planner/202611/8295261-file-4721471502265263407.mp4",
+  "texto": "Super clipping en la Fórmula 1: el coche recarga la batería al final de la recta aunque el piloto vaya a fondo. Por eso el motor cambia en 2027.\n\n#F1 #Fórmula1 #superclipping #motor #sabíasque",
+  "metricool_id": 447265083
+ },
+ {
+  "cuando": "2026-12-27T06:00:00+01:00",
+  "red": "instagram",
+  "tema": "Días cortos S3",
+  "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-m9em3e/dias-videos/dias_s3.mp4",
+  "texto": "Noche polar: en Tromsø (Noruega) el Sol no sale, más o menos, del 27 de noviembre al 15 de enero. En Quito, el día dura unas 12 horas todo el año, y en Ushuaia el 21 de diciembre hay 17 h 20 min de Sol.\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#nochepolar #Noruega #astronomía #invierno #curiosidades",
+  "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-m9em3e/dias-videos/portada_dias_s3.jpg"
+ },
+ {
+  "cuando": "2026-12-27T06:00:00+01:00",
+  "red": "facebook",
+  "tema": "Días cortos S3",
+  "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-m9em3e/dias-videos/dias_s3.mp4",
+  "texto": "Noche polar: en Tromsø (Noruega) el Sol no sale, más o menos, del 27 de noviembre al 15 de enero. En Quito, el día dura unas 12 horas todo el año, y en Ushuaia el 21 de diciembre hay 17 h 20 min de Sol.\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#nochepolar #Noruega #astronomía #invierno #curiosidades"
+ },
+ {
+  "cuando": "2026-12-29T06:00:00+01:00",
+  "red": "instagram",
+  "tema": "MotoGP S1",
+  "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-xudyjd/motogp-media/motogp_s1.mp4",
+  "texto": "MotoGP 2027: adiós a las motos de 1000 cc. Su récord, 368,6 km/h (Jorge Martín, Mugello 2026). Desde 2027, motos de 850 cc, y el último campeón de las 1000, Marc Márquez, se retira.\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#MotoGP #MotoGP2027 #motos #MarcMarquez #curiosidades",
+  "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-xudyjd/motogp-media/portada_motogp_s1.jpg"
+ },
+ {
+  "cuando": "2026-12-29T06:00:00+01:00",
+  "red": "facebook",
+  "tema": "MotoGP S1",
+  "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-xudyjd/motogp-media/motogp_s1.mp4",
+  "texto": "MotoGP 2027: adiós a las motos de 1000 cc. Su récord, 368,6 km/h (Jorge Martín, Mugello 2026). Desde 2027, motos de 850 cc, y el último campeón de las 1000, Marc Márquez, se retira.\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#MotoGP #MotoGP2027 #motos #MarcMarquez #curiosidades"
+ },
+ {
+  "cuando": "2026-12-31T06:00:00+01:00",
+  "red": "instagram",
+  "tema": "MotoGP S2",
+  "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-xudyjd/motogp-media/motogp_s2.mp4",
+  "texto": "MotoGP 2027 prohíbe los sistemas para bajar la moto (holeshot): desde finales de 2018 las motos se agachan en la salida para no levantarse de delante.\n\n¿Quieres la historia entera? Búscanos en YouTube como A Saber\n\n#MotoGP #MotoGP2027 #holeshot #motos #sabíasque",
+  "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-xudyjd/motogp-media/portada_motogp_s2.jpg"
+ },
+ {
+  "cuando": "2026-12-31T06:00:00+01:00",
+  "red": "facebook",
+  "tema": "MotoGP S2",
+  "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-xudyjd/motogp-media/motogp_s2.mp4",
+  "texto": "MotoGP 2027 prohíbe los sistemas para bajar la moto (holeshot): desde finales de 2018 las motos se agachan en la salida para no levantarse de delante.\n\n¿Quieres la historia entera? Búscanos en YouTube como A Saber\n\n#MotoGP #MotoGP2027 #holeshot #motos #sabíasque"
+ },
+ {
+  "cuando": "2027-01-02T06:00:00+01:00",
+  "red": "instagram",
+  "tema": "MotoGP S3",
+  "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-xudyjd/motogp-media/motogp_s3.mp4",
+  "texto": "MotoGP 850 cc: en el primer test, el 1 de diciembre de 2026 en Valencia, Quartararo (Honda) marcó 1:29.271, casi un segundo y medio más lento que la pole de las 1000.\n\n#MotoGP #MotoGP2027 #Quartararo #Pirelli #motos",
+  "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-xudyjd/motogp-media/portada_motogp_s3.jpg"
+ },
+ {
+  "cuando": "2027-01-02T06:00:00+01:00",
+  "red": "facebook",
+  "tema": "MotoGP S3",
+  "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-xudyjd/motogp-media/motogp_s3.mp4",
+  "texto": "MotoGP 850 cc: en el primer test, el 1 de diciembre de 2026 en Valencia, Quartararo (Honda) marcó 1:29.271, casi un segundo y medio más lento que la pole de las 1000.\n\n#MotoGP #MotoGP2027 #Quartararo #Pirelli #motos"
+ },
+ {
+  "cuando": "2027-01-05T06:00:00+01:00",
+  "red": "instagram",
+  "tema": "Cargueros S1",
+  "video_url": "https://static.metricool.com/planner/202611/8295261-file-7878830155030756498.mp4",
+  "texto": "El NS Savannah, el primer carguero nuclear (1962), gastó unos 74 kilos de uranio donde un barco normal habría quemado casi 110 millones de litros de combustible. Y aun así fue un fracaso. 🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#barcosnucleares #energíanuclear #barcos #curiosidades #historia",
+  "portada_url": "https://static.metricool.com/planner/202611/8295261-file-1950177540292161325.jpeg",
+  "metricool_id": 447265460
+ },
+ {
+  "cuando": "2027-01-05T06:00:00+01:00",
+  "red": "facebook",
+  "tema": "Cargueros S1",
+  "video_url": "https://static.metricool.com/planner/202611/8295261-file-7878830155030756498.mp4",
+  "texto": "El NS Savannah, el primer carguero nuclear (1962), gastó unos 74 kilos de uranio donde un barco normal habría quemado casi 110 millones de litros de combustible. Y aun así fue un fracaso. 🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#barcosnucleares #energíanuclear #barcos #curiosidades #historia",
+  "metricool_id": 447265460
+ },
+ {
+  "cuando": "2027-01-07T06:00:00+01:00",
+  "red": "instagram",
+  "tema": "Cargueros S2",
+  "video_url": "https://static.metricool.com/planner/202611/8295261-file-3619470571827707964.mp4",
+  "texto": "El 1 de septiembre de 1974, el Mutsu japonés dejó escapar algo de radiación en su primera prueba. Los pescadores no le dejaron volver a puerto durante más de 50 días. ¿Quieres la historia entera? Búscanos en YouTube como A Saber\n\n#barcosnucleares #energíanuclear #Japón #historia #curiosidades",
+  "portada_url": "https://static.metricool.com/planner/202611/8295261-file-9989386777669455979.jpeg",
+  "metricool_id": 447265470
+ },
+ {
+  "cuando": "2027-01-07T06:00:00+01:00",
+  "red": "facebook",
+  "tema": "Cargueros S2",
+  "video_url": "https://static.metricool.com/planner/202611/8295261-file-3619470571827707964.mp4",
+  "texto": "El 1 de septiembre de 1974, el Mutsu japonés dejó escapar algo de radiación en su primera prueba. Los pescadores no le dejaron volver a puerto durante más de 50 días. ¿Quieres la historia entera? Búscanos en YouTube como A Saber\n\n#barcosnucleares #energíanuclear #Japón #historia #curiosidades",
+  "metricool_id": 447265470
+ },
+ {
+  "cuando": "2027-01-12T06:00:00+01:00",
+  "red": "instagram",
+  "tema": "Bluetooth S1",
+  "video_url": "https://static.metricool.com/planner/202611/8295261-file-8890292196185485495.mp4",
+  "texto": "Hablar sin internet de móvil a móvil: el 8 de septiembre de 2025, Bitchat tuvo casi 50.000 descargas en Nepal en un solo día. Así funcionan las apps de mensajes por Bluetooth, y su gran pega.\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#Bluetooth #sininternet #tecnología #móvil #curiosidades",
+  "portada_url": "https://static.metricool.com/planner/202611/8295261-file-13119721617550301723.jpeg",
+  "metricool_id": 447265478
+ },
+ {
+  "cuando": "2027-01-12T06:00:00+01:00",
+  "red": "facebook",
+  "tema": "Bluetooth S1",
+  "video_url": "https://static.metricool.com/planner/202611/8295261-file-8890292196185485495.mp4",
+  "texto": "Hablar sin internet de móvil a móvil: el 8 de septiembre de 2025, Bitchat tuvo casi 50.000 descargas en Nepal en un solo día. Así funcionan las apps de mensajes por Bluetooth, y su gran pega.\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#Bluetooth #sininternet #tecnología #móvil #curiosidades",
+  "metricool_id": 447265478
+ },
+ {
+  "cuando": "2027-01-14T06:00:00+01:00",
+  "red": "instagram",
+  "tema": "Bluetooth S2",
+  "video_url": "https://static.metricool.com/planner/202611/8295261-file-12783656755517363681.mp4",
+  "texto": "Cobertura móvil en un apagón: el Gobierno anunció en junio de 2026 que obligará a mantener al menos 4 horas. Por qué se cayó el móvil el 28 de abril de 2025 y qué apps funcionan sin internet.\n\n¿Quieres la historia entera? Búscanos en YouTube como A Saber\n\n#apagón #apagónEspaña #móvil #sininternet #España",
+  "portada_url": "https://static.metricool.com/planner/202611/8295261-file-5637460167173756638.jpeg",
+  "metricool_id": 447265492
+ },
+ {
+  "cuando": "2027-01-14T06:00:00+01:00",
+  "red": "facebook",
+  "tema": "Bluetooth S2",
+  "video_url": "https://static.metricool.com/planner/202611/8295261-file-12783656755517363681.mp4",
+  "texto": "Cobertura móvil en un apagón: el Gobierno anunció en junio de 2026 que obligará a mantener al menos 4 horas. Por qué se cayó el móvil el 28 de abril de 2025 y qué apps funcionan sin internet.\n\n¿Quieres la historia entera? Búscanos en YouTube como A Saber\n\n#apagón #apagónEspaña #móvil #sininternet #España",
+  "metricool_id": 447265492
+ },
+ {
+  "cuando": "2027-01-19T06:00:00+01:00",
+  "red": "instagram",
+  "tema": "Flipper S1",
+  "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-fc7aa2/tmp-flipper/flipper_s1.mp4",
+  "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-fc7aa2/tmp-flipper/portada_s1.jpg",
+  "texto": "Flipper Zero: en febrero de 2024 Canadá quiso prohibirlo para frenar los robos de coches. Pero los coches modernos usan códigos que cambian, y un mes después rectificó. ¿Tú lo prohibirías?\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#FlipperZero #ciberseguridad #hacker #tecnología #curiosidades"
+ },
+ {
+  "cuando": "2027-01-19T06:00:00+01:00",
+  "red": "facebook",
+  "tema": "Flipper S1",
+  "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-fc7aa2/tmp-flipper/flipper_s1.mp4",
+  "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-fc7aa2/tmp-flipper/portada_s1.jpg",
+  "texto": "Flipper Zero: en febrero de 2024 Canadá quiso prohibirlo para frenar los robos de coches. Pero los coches modernos usan códigos que cambian, y un mes después rectificó. ¿Tú lo prohibirías?\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#FlipperZero #ciberseguridad #hacker #tecnología #curiosidades"
+ },
+ {
+  "cuando": "2027-01-21T06:00:00+01:00",
+  "red": "instagram",
+  "tema": "Flipper S2",
+  "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-fc7aa2/tmp-flipper/flipper_s2.mp4",
+  "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-fc7aa2/tmp-flipper/portada_s2.jpg",
+  "texto": "Flipper Zero e iPhone: en 2023, un programa modificado llenaba los iPhone de ventanas emergentes hasta bloquearlos. Apple lo arregló con iOS 17.2. ¿Tienes el móvil actualizado?\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#FlipperZero #ciberseguridad #hacker #tecnología #curiosidades"
+ },
+ {
+  "cuando": "2027-01-21T06:00:00+01:00",
+  "red": "facebook",
+  "tema": "Flipper S2",
+  "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-fc7aa2/tmp-flipper/flipper_s2.mp4",
+  "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-fc7aa2/tmp-flipper/portada_s2.jpg",
+  "texto": "Flipper Zero e iPhone: en 2023, un programa modificado llenaba los iPhone de ventanas emergentes hasta bloquearlos. Apple lo arregló con iOS 17.2. ¿Tienes el móvil actualizado?\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#FlipperZero #ciberseguridad #hacker #tecnología #curiosidades"
+ },
+ {
+  "cuando": "2027-01-23T06:00:00+01:00",
+  "red": "instagram",
+  "tema": "Flipper S3",
+  "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-fc7aa2/tmp-flipper/flipper_s3.mp4",
+  "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-fc7aa2/tmp-flipper/portada_s3.jpg",
+  "texto": "Flipper Zero y tu tarjeta del banco: puede leer el número y la caducidad, lo mismo que va impreso, pero no el código de seguridad, el PIN ni las claves del chip. No sirve para pagar. ¿Lo sabías?\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#FlipperZero #ciberseguridad #hacker #tecnología #curiosidades"
+ },
+ {
+  "cuando": "2027-01-23T06:00:00+01:00",
+  "red": "facebook",
+  "tema": "Flipper S3",
+  "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-fc7aa2/tmp-flipper/flipper_s3.mp4",
+  "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-fc7aa2/tmp-flipper/portada_s3.jpg",
+  "texto": "Flipper Zero y tu tarjeta del banco: puede leer el número y la caducidad, lo mismo que va impreso, pero no el código de seguridad, el PIN ni las claves del chip. No sirve para pagar. ¿Lo sabías?\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#FlipperZero #ciberseguridad #hacker #tecnología #curiosidades"
+ },
+ {
+  "cuando": "2027-02-09T06:00:00+01:00",
+  "red": "instagram",
+  "tema": "Neumáticos S1",
+  "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-54s2vd/neum-media/neumaticos_s1.mp4",
+  "texto": "Neumáticos para coches eléctricos: el Audi A3 TFSI e híbrido enchufable pesa 1.675 kg, 275 más que el A3 de gasolina, y lleva la misma rueda, 225/40 R18. Por eso existen las ruedas HL, de carga alta, que aguantan más peso a la misma presión. 🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#cocheselectricos #neumaticos #Audi #coches #curiosidades",
+  "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-54s2vd/neum-media/portada_neumaticos_s1.jpg"
+ },
+ {
+  "cuando": "2027-02-09T06:00:00+01:00",
+  "red": "facebook",
+  "tema": "Neumáticos S1",
+  "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-54s2vd/neum-media/neumaticos_s1.mp4",
+  "texto": "Neumáticos para coches eléctricos: el Audi A3 TFSI e híbrido enchufable pesa 1.675 kg, 275 más que el A3 de gasolina, y lleva la misma rueda, 225/40 R18. Por eso existen las ruedas HL, de carga alta, que aguantan más peso a la misma presión. 🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#cocheselectricos #neumaticos #Audi #coches #curiosidades"
+ },
+ {
+  "cuando": "2027-02-11T06:00:00+01:00",
+  "red": "instagram",
+  "tema": "Neumáticos S2",
+  "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-54s2vd/neum-media/neumaticos_s2.mp4",
+  "texto": "Neumáticos y autonomía: según el laboratorio Oak Ridge (2024), las ruedas de recambio tienen de media una quinta parte más de resistencia a la rodadura que las de fábrica, y un eléctrico puede perder entre un 2 y un 14 % de autonomía en carretera. ¿Quieres la historia entera? Búscanos en YouTube como A Saber\n\n#cocheselectricos #neumaticos #autonomia #coches #sabíasque",
+  "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-54s2vd/neum-media/portada_neumaticos_s2.jpg"
+ },
+ {
+  "cuando": "2027-02-11T06:00:00+01:00",
+  "red": "facebook",
+  "tema": "Neumáticos S2",
+  "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-54s2vd/neum-media/neumaticos_s2.mp4",
+  "texto": "Neumáticos y autonomía: según el laboratorio Oak Ridge (2024), las ruedas de recambio tienen de media una quinta parte más de resistencia a la rodadura que las de fábrica, y un eléctrico puede perder entre un 2 y un 14 % de autonomía en carretera. ¿Quieres la historia entera? Búscanos en YouTube como A Saber\n\n#cocheselectricos #neumaticos #autonomia #coches #sabíasque"
+ },
+ {
+  "cuando": "2027-02-13T06:00:00+01:00",
+  "red": "instagram",
+  "tema": "Neumáticos S3",
+  "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-54s2vd/neum-media/neumaticos_s3.mp4",
+  "texto": "Neumáticos con espuma: en un eléctrico lo que más suena son las ruedas. El aire de dentro vibra como un tambor, un zumbido de unos 200 hercios, y un anillo de espuma lo apaga: Tesla dice que 6 decibelios; Hankook, hasta 9.\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#cocheselectricos #neumaticos #Tesla #coches #curiosidades",
+  "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-54s2vd/neum-media/portada_neumaticos_s3.jpg"
+ },
+ {
+  "cuando": "2027-02-13T06:00:00+01:00",
+  "red": "facebook",
+  "tema": "Neumáticos S3",
+  "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-54s2vd/neum-media/neumaticos_s3.mp4",
+  "texto": "Neumáticos con espuma: en un eléctrico lo que más suena son las ruedas. El aire de dentro vibra como un tambor, un zumbido de unos 200 hercios, y un anillo de espuma lo apaga: Tesla dice que 6 decibelios; Hankook, hasta 9.\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#cocheselectricos #neumaticos #Tesla #coches #curiosidades"
+ }
 ]
