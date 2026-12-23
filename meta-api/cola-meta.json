@@ -336,14 +336,28 @@
     "tema": "Días cortos S2",
     "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-m9em3e/dias-videos/dias_s2.mp4",
     "texto": "El 3 de enero de 2027 la Tierra estará en su punto más cercano al Sol, a unos 147 millones de km, y aquí será pleno invierno. Las estaciones no vienen de la distancia, sino de la inclinación de la Tierra. ¿Quieres la explicación entera? Búscanos en YouTube como A Saber\n\n#invierno #Tierra #Sol #astronomía #sabíasque",
-    "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-m9em3e/dias-videos/portada_dias_s2.jpg"
+    "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-m9em3e/dias-videos/portada_dias_s2.jpg",
+    "hecho": {
+      "cuando": "2026-12-23T05:04:31.836719+00:00",
+      "red": "instagram",
+      "id": "18116117021179389",
+      "url": "https://www.instagram.com/reel/DhR1VBQMQg7/",
+      "contenedor": "18089265281466161"
+    }
   },
   {
     "cuando": "2026-12-23T06:00:00+01:00",
     "red": "facebook",
     "tema": "Días cortos S2",
     "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-m9em3e/dias-videos/dias_s2.mp4",
-    "texto": "El 3 de enero de 2027 la Tierra estará en su punto más cercano al Sol, a unos 147 millones de km, y aquí será pleno invierno. Las estaciones no vienen de la distancia, sino de la inclinación de la Tierra. ¿Quieres la explicación entera? Búscanos en YouTube como A Saber\n\n#invierno #Tierra #Sol #astronomía #sabíasque"
+    "texto": "El 3 de enero de 2027 la Tierra estará en su punto más cercano al Sol, a unos 147 millones de km, y aquí será pleno invierno. Las estaciones no vienen de la distancia, sino de la inclinación de la Tierra. ¿Quieres la explicación entera? Búscanos en YouTube como A Saber\n\n#invierno #Tierra #Sol #astronomía #sabíasque",
+    "hecho": {
+      "cuando": "2026-12-23T05:04:39.411089+00:00",
+      "red": "facebook",
+      "id": "1730773231750279",
+      "url": "https://www.facebook.com/reel/1730773231750279",
+      "programado": null
+    }
   },
   {
     "cuando": "2026-12-24T06:00:00+01:00",
