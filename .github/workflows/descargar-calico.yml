@@ -1,0 +1,31 @@
+name: Descargar clips de Calico (canal oficial, con permiso de 0xWord)
+# La nube de Claude no puede descargar de YouTube. Lee calico-clips/lista.txt ("clave|id de YouTube")
+# y deja los vídeos (720p) como artefacto del workflow durante 3 días. No se suben al repositorio.
+on:
+  push:
+    branches: [claude/project-thread-nqwnii]
+    paths: ['calico-clips/lista.txt']
+  workflow_dispatch:
+jobs:
+  bajar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+      - name: Descargar
+        run: |
+          pip install -q -U yt-dlp
+          mkdir -p out
+          while IFS='|' read -r k id; do
+            [ -z "$k" ] && continue
+            yt-dlp -q --no-warnings -f "bv*[height<=720][ext=mp4]+ba[ext=m4a]/b[height<=720]" --merge-output-format mp4 -o "out/$k.%(ext)s" "https://www.youtube.com/watch?v=$id" || echo "FALLO $k $id" >> out/fallos.txt
+            sleep 3
+          done < calico-clips/lista.txt
+          ls -la out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: calico-clips
+          path: out/
+          retention-days: 3
