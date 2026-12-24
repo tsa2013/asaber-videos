@@ -15,7 +15,7 @@ Uso:
   python3 meta_publish.py ig-reel video.mp4 --texto-archivo texto.txt [--portada-url URL]
           [--portada-seg 1.5] [--sin-feed] [--prueba]
   python3 meta_publish.py fb-reel video.mp4 --texto-archivo texto.txt [--titulo T]
-          [--programar 2026-12-08T06:00:00+01:00]
+          [--programar 2026-12-08T06:00:00+01:00] [--portada-url URL]
   python3 meta_publish.py cola  [--archivo cola-meta.json] [--ahora ISO]   # publica lo que toque
   python3 meta_publish.py estadisticas [--dias 30] [--json salida.json]
   python3 meta_publish.py borrar-ig MEDIA_ID                               # necesita instagram_manage_contents
@@ -164,7 +164,37 @@ def ig_reel(video, texto, portada_url=None, portada_seg=None, feed=True, forzar=
 
 
 # ---------------------------------------------------------------- Facebook
-def fb_reel(video, texto, titulo=None, programar=None):
+def fb_portada(vid, imagen):
+    """Pone una portada propia (bytes JPEG 9:16, máx. 10 MB) a un Reel de la Página ya subido."""
+    r = requests.post(f"{GRAPH}/{vid}/thumbnails", timeout=120,
+                      data={"access_token": token(), "is_preferred": "true"},
+                      files={"source": ("portada.jpg", imagen, "image/jpeg")})
+    try:
+        j = r.json()
+    except ValueError:
+        raise MetaError(f"Portada de Facebook: HTTP {r.status_code} {r.text[:200]}")
+    if r.status_code >= 400 or not j.get("success"):
+        raise MetaError(f"Portada de Facebook: {j.get('error', j)}")
+
+
+def fb_poner_portada(vid, portada_url):
+    """Espera a que Facebook procese el Reel y le pone la portada. Nunca hace fallar la publicación."""
+    try:
+        img = requests.get(portada_url, timeout=60)
+        img.raise_for_status()
+        for _ in range(12):  # hasta ~2 min
+            st = api("GET", vid, fields="status").get("status", {})
+            if st.get("processing_phase", {}).get("status") == "complete":
+                break
+            time.sleep(10)
+        fb_portada(vid, img.content)
+        return "ok"
+    except (MetaError, requests.RequestException) as e:
+        print("AVISO: Reel de Facebook publicado, pero sin portada:", vid, e)
+        return f"sin portada: {e}"
+
+
+def fb_reel(video, texto, titulo=None, programar=None, portada_url=None):
     i = ids()
     ini = api("POST", f"{i['page']}/video_reels", upload_phase="start")
     vid = ini["video_id"]
@@ -183,8 +213,11 @@ def fb_reel(video, texto, titulo=None, programar=None):
     else:
         params["video_state"] = "PUBLISHED"
     api("POST", f"{i['page']}/video_reels", **params)
-    return {"red": "facebook", "id": vid, "url": f"https://www.facebook.com/reel/{vid}",
-            "programado": programar}
+    res = {"red": "facebook", "id": vid, "url": f"https://www.facebook.com/reel/{vid}",
+           "programado": programar}
+    if portada_url:
+        res["portada"] = fb_poner_portada(vid, portada_url)
+    return res
 
 
 # ---------------------------------------------------------------- cola
@@ -216,6 +249,7 @@ def cola(args):
         items = json.load(f)
     ahora = dt.datetime.fromisoformat(args.ahora) if args.ahora else dt.datetime.now(dt.timezone.utc)
     hechos = 0
+    portadas = []  # las de Facebook van al final, con la cola ya guardada
     for it in items:
         if it.get("hecho") or dt.datetime.fromisoformat(it["cuando"]) > ahora:
             continue
@@ -229,7 +263,13 @@ def cola(args):
                 res = ig_reel(os.path.join(base, it["video"]), texto, it.get("portada_url"), it.get("portada_seg"))
             else:
                 video = descargar(it["video_url"]) if it.get("video_url") else os.path.join(base, it["video"])
+                # sin portada propia, usa la del Reel de Instagram del mismo vídeo
+                portada = it.get("portada_url") or next(
+                    (o["portada_url"] for o in items if o["red"] == "instagram" and o.get("portada_url")
+                     and nombre and (o.get("video") or o.get("video_url")) == nombre), None)
                 res = fb_reel(video, texto, it.get("titulo"))
+                if portada:
+                    portadas.append((res["id"], portada))
             it["hecho"] = {"cuando": dt.datetime.now(dt.timezone.utc).isoformat(), **res}
             it.pop("error", None)
             hechos += 1
@@ -242,6 +282,8 @@ def cola(args):
         json.dump(items, f, ensure_ascii=False, indent=2)
     os.replace(tmp, path)
     print(f"{hechos} publicado(s).")
+    for vid, url in portadas:
+        print("Portada de Facebook", vid, fb_poner_portada(vid, url))
 
 
 # ---------------------------------------------------------------- estadísticas
@@ -339,6 +381,7 @@ def main():
     b.add_argument("--texto-archivo")
     b.add_argument("--titulo")
     b.add_argument("--programar", help="ISO con zona, 10 min a 29 días vista")
+    b.add_argument("--portada-url")
     c = sub.add_parser("cola")
     c.add_argument("--archivo", default=COLA_DEF)
     c.add_argument("--ahora")
@@ -355,7 +398,8 @@ def main():
             print(json.dumps(ig_reel(args.video, leer_texto(args), args.portada_url, args.portada_seg,
                                      not args.sin_feed, args.forzar), ensure_ascii=False))
         elif args.cmd == "fb-reel":
-            print(json.dumps(fb_reel(args.video, leer_texto(args), args.titulo, args.programar), ensure_ascii=False))
+            print(json.dumps(fb_reel(args.video, leer_texto(args), args.titulo, args.programar,
+                                     args.portada_url), ensure_ascii=False))
         elif args.cmd == "cola":
             cola(args)
         elif args.cmd == "estadisticas":
