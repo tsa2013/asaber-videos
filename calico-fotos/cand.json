@@ -1,6 +1,6 @@
 [
   {
-    "tag": "chema",
+    "tag": "cebrian",
     "idx": 1,
     "file": "Chema Alonso.jpg",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Chema_Alonso.jpg/960px-Chema_Alonso.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -11,41 +11,8 @@
     "desc": "Chema Alonso, CDO Telefonica"
   },
   {
-    "tag": "chema",
+    "tag": "cebrian",
     "idx": 2,
-    "file": "La alcaldesa visita las instalaciones del Distrito Telefónica en Madrid 11.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/La_alcaldesa_visita_las_instalaciones_del_Distrito_Telef%C3%B3nica_en_Madrid_11.jpg/960px-La_alcaldesa_visita_las_instalaciones_del_Distrito_Telef%C3%B3nica_en_Madrid_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "w": 1500,
-    "h": 1000,
-    "lic": "CC BY 4.0",
-    "autor": "Diario de Madrid",
-    "desc": "La alcaldesa de Madrid, Manuela Carmena, ha visitado esta tarde el Distrito Telefónica en Madrid, donde conoció algunas de las iniciativas de la compañía que pueden ayudar a la transformación digital "
-  },
-  {
-    "tag": "chema",
-    "idx": 3,
-    "file": "Chema Alonso (cropped).jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Chema_Alonso_%28cropped%29.jpg/960px-Chema_Alonso_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "w": 2002,
-    "h": 2371,
-    "lic": "CC BY-SA 4.0",
-    "autor": "Telefonica Spain",
-    "desc": "Chema Alonso, CDO Telefonica"
-  },
-  {
-    "tag": "chema",
-    "idx": 4,
-    "file": "La alcaldesa visita las instalaciones del Distrito Telefónica en Madrid 05.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/La_alcaldesa_visita_las_instalaciones_del_Distrito_Telef%C3%B3nica_en_Madrid_05.jpg/960px-La_alcaldesa_visita_las_instalaciones_del_Distrito_Telef%C3%B3nica_en_Madrid_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "w": 1500,
-    "h": 1000,
-    "lic": "CC BY 4.0",
-    "autor": "Diario de Madrid",
-    "desc": "La alcaldesa de Madrid, Manuela Carmena, ha visitado esta tarde el Distrito Telefónica en Madrid, donde conoció algunas de las iniciativas de la compañía que pueden ayudar a la transformación digital "
-  },
-  {
-    "tag": "chema",
-    "idx": 5,
     "file": "CHEMA ALONSO.jpg",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/CHEMA_ALONSO.jpg/960px-CHEMA_ALONSO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "w": 1544,
@@ -55,7 +22,40 @@
     "desc": "At TheEvnt 2011.theevnt.com/"
   },
   {
-    "tag": "chema",
+    "tag": "cebrian",
+    "idx": 3,
+    "file": "La alcaldesa visita las instalaciones del Distrito Telefónica en Madrid 11.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/La_alcaldesa_visita_las_instalaciones_del_Distrito_Telef%C3%B3nica_en_Madrid_11.jpg/960px-La_alcaldesa_visita_las_instalaciones_del_Distrito_Telef%C3%B3nica_en_Madrid_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 1500,
+    "h": 1000,
+    "lic": "CC BY 4.0",
+    "autor": "Diario de Madrid",
+    "desc": "La alcaldesa de Madrid, Manuela Carmena, ha visitado esta tarde el Distrito Telefónica en Madrid, donde conoció algunas de las iniciativas de la compañía que pueden ayudar a la transformación digital "
+  },
+  {
+    "tag": "cebrian",
+    "idx": 4,
+    "file": "Chema Alonso (cropped).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Chema_Alonso_%28cropped%29.jpg/960px-Chema_Alonso_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 2002,
+    "h": 2371,
+    "lic": "CC BY-SA 4.0",
+    "autor": "Telefonica Spain",
+    "desc": "Chema Alonso, CDO Telefonica"
+  },
+  {
+    "tag": "cebrian",
+    "idx": 5,
+    "file": "La alcaldesa visita las instalaciones del Distrito Telefónica en Madrid 05.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/La_alcaldesa_visita_las_instalaciones_del_Distrito_Telef%C3%B3nica_en_Madrid_05.jpg/960px-La_alcaldesa_visita_las_instalaciones_del_Distrito_Telef%C3%B3nica_en_Madrid_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 1500,
+    "h": 1000,
+    "lic": "CC BY 4.0",
+    "autor": "Diario de Madrid",
+    "desc": "La alcaldesa de Madrid, Manuela Carmena, ha visitado esta tarde el Distrito Telefónica en Madrid, donde conoció algunas de las iniciativas de la compañía que pueden ayudar a la transformación digital "
+  },
+  {
+    "tag": "cebrian",
     "idx": 6,
     "file": "Chema Alonso en la ekoparty2013.jpg",
     "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Chema_Alonso_en_la_ekoparty2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
