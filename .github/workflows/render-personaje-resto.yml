@@ -1,0 +1,32 @@
+name: Render personaje 3D, tramos rezagados
+on:
+  push:
+    branches: [claude/project-thread-a9ca7c]
+    paths: ['.github/workflows/render-personaje-resto.yml']
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        resto: [1, 3, 7]
+        bloque: [0, 120, 240, 360, 480, 600]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Instalar Blender (bpy)
+        run: pip install -q bpy numpy scipy scikit-image soundfile
+      - name: Renderizar fotogramas
+        run: |
+          A=$(( ${{ matrix.resto }} + ${{ matrix.bloque }} )); B=$(( A + 100 )); [ $B -gt 676 ] && B=676
+          python personaje-3d/escena.py out --frames $A-$B --paso 20 --samples 32 2>&1 | grep -E "^frame|Error|Traceback|File"
+          ls out/*.png
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: resto-${{ matrix.resto }}-${{ matrix.bloque }}
+          path: out/*.png
+          retention-days: 5
