@@ -427,7 +427,14 @@
     "video_url": "https://static.metricool.com/planner/202611/8295261-file-4721471502265263407.mp4",
     "texto": "Super clipping en la Fórmula 1: el coche recarga la batería al final de la recta aunque el piloto vaya a fondo. Por eso el motor cambia en 2027.\n\n#F1 #Fórmula1 #superclipping #motor #sabíasque",
     "portada_url": "https://static.metricool.com/planner/202611/8295261-file-5207328873041832953.jpeg",
-    "metricool_id": 447265083
+    "metricool_id": 447265083,
+    "hecho": {
+      "cuando": "2026-12-26T05:05:43.500727+00:00",
+      "red": "instagram",
+      "id": "18077660000546650",
+      "url": "https://www.instagram.com/reel/DhZj3SjhJo2/",
+      "contenedor": "18089982461466161"
+    }
   },
   {
     "cuando": "2026-12-26T06:00:00+01:00",
@@ -435,7 +442,14 @@
     "tema": "F1 S3 super clipping",
     "video_url": "https://static.metricool.com/planner/202611/8295261-file-4721471502265263407.mp4",
     "texto": "Super clipping en la Fórmula 1: el coche recarga la batería al final de la recta aunque el piloto vaya a fondo. Por eso el motor cambia en 2027.\n\n#F1 #Fórmula1 #superclipping #motor #sabíasque",
-    "metricool_id": 447265083
+    "metricool_id": 447265083,
+    "hecho": {
+      "cuando": "2026-12-26T05:05:52.775701+00:00",
+      "red": "facebook",
+      "id": "1153163223989276",
+      "url": "https://www.facebook.com/reel/1153163223989276",
+      "programado": null
+    }
   },
   {
     "cuando": "2026-12-27T06:00:00+01:00",
