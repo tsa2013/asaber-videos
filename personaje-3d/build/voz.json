@@ -1,0 +1,40 @@
+{
+ "dur": 22.579291666666666,
+ "planos": [
+  {
+   "t": "Así es un *motor de gasolina* por dentro.",
+   "a": 0.25,
+   "b": 2.92
+  },
+  {
+   "t": "Aquí arriba, la *bujía* lanza una chispa,",
+   "a": 3.92,
+   "b": 6.602
+  },
+  {
+   "t": "y la gasolina, mezclada con aire, se quema *de golpe*.",
+   "a": 6.802,
+   "b": 10.065
+  },
+  {
+   "t": "Ese empujón hace bajar el *pistón*.",
+   "a": 11.065,
+   "b": 12.911
+  },
+  {
+   "t": "La *biela* lleva la fuerza hasta aquí abajo,",
+   "a": 13.561,
+   "b": 15.882
+  },
+  {
+   "t": "y el *cigüeñal* la convierte en giro.",
+   "a": 16.332,
+   "b": 18.248
+  },
+  {
+   "t": "¡Y ese giro es el que mueve las *ruedas* de tu coche!",
+   "a": 18.998,
+   "b": 21.819
+  }
+ ]
+}
