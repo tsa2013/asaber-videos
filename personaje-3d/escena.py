@@ -1,11 +1,12 @@
 # Render de la prueba. Uso: escena.py <salida> --t 0.5,5.0 | --frames a-b  [--pct 100] [--samples 64] [--nomb] [--cam x,y,z,mx,my,mz,f] [--solo]
 import bpy,sys,os,math,time,numpy as np
+OUT=os.path.abspath(sys.argv[1])   # antes del chdir: la ruta es relativa a donde se lanza
 AQ=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,AQ); os.chdir(AQ)
 arg=lambda n,d=None: sys.argv[sys.argv.index(n)+1] if n in sys.argv else d
 bpy.ops.wm.read_factory_settings(use_empty=True)
 import estudio, motor3d as MM, cuerpo, anim
 from mathutils import Matrix
-OUT=os.path.abspath(sys.argv[1]); os.makedirs(OUT,exist_ok=True)
+os.makedirs(OUT,exist_ok=True)
 sc=estudio.monta(int(arg('--pct',100)),int(arg('--samples',64))); mo=MM.Motor() if '--solo' not in sys.argv else None; cu=cuerpo.Cuerpo(); MB='--nomb' not in sys.argv
 if '--hilos' in sys.argv: sc.render.threads_mode='FIXED'; sc.render.threads=int(arg('--hilos'))
 if MB: sc.render.use_motion_blur=True; sc.render.motion_blur_shutter=.5

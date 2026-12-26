@@ -20,9 +20,11 @@ jobs:
         run: pip install -q bpy numpy scipy scikit-image soundfile
       - name: Renderizar fotogramas (1 de cada 20, empezando en el del tramo)
         run: |
+          python personaje-3d/escena.py prueba --frames 0-0 --samples 1 --pct 5 > /dev/null 2>&1; test -s prueba/f0000.png
           python personaje-3d/escena.py out --frames ${{ matrix.tramo }}-676 --paso 20 --samples 32 2>&1 | grep -E "^frame|Error|Traceback|File"
           test $(ls out/*.png | wc -l) -ge 33
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: personaje-${{ matrix.tramo }}
           path: out/*.png
