@@ -457,14 +457,28 @@
     "tema": "Días cortos S3",
     "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-m9em3e/dias-videos/dias_s3.mp4",
     "texto": "Noche polar: en Tromsø (Noruega) el Sol no sale, más o menos, del 27 de noviembre al 15 de enero. En Quito, el día dura unas 12 horas todo el año, y en Ushuaia el 21 de diciembre hay 17 h 20 min de Sol.\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#nochepolar #Noruega #astronomía #invierno #curiosidades",
-    "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-m9em3e/dias-videos/portada_dias_s3.jpg"
+    "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-m9em3e/dias-videos/portada_dias_s3.jpg",
+    "hecho": {
+      "cuando": "2026-12-27T05:04:45.088841+00:00",
+      "red": "instagram",
+      "id": "18125651590989193",
+      "url": "https://www.instagram.com/reel/DhcIiUYON9a/",
+      "contenedor": "18090232562466161"
+    }
   },
   {
     "cuando": "2026-12-27T06:00:00+01:00",
     "red": "facebook",
     "tema": "Días cortos S3",
     "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-m9em3e/dias-videos/dias_s3.mp4",
-    "texto": "Noche polar: en Tromsø (Noruega) el Sol no sale, más o menos, del 27 de noviembre al 15 de enero. En Quito, el día dura unas 12 horas todo el año, y en Ushuaia el 21 de diciembre hay 17 h 20 min de Sol.\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#nochepolar #Noruega #astronomía #invierno #curiosidades"
+    "texto": "Noche polar: en Tromsø (Noruega) el Sol no sale, más o menos, del 27 de noviembre al 15 de enero. En Quito, el día dura unas 12 horas todo el año, y en Ushuaia el 21 de diciembre hay 17 h 20 min de Sol.\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#nochepolar #Noruega #astronomía #invierno #curiosidades",
+    "hecho": {
+      "cuando": "2026-12-27T05:04:54.820264+00:00",
+      "red": "facebook",
+      "id": "1764381008562586",
+      "url": "https://www.facebook.com/reel/1764381008562586",
+      "programado": null
+    }
   },
   {
     "cuando": "2026-12-29T06:00:00+01:00",
