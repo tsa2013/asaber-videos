@@ -486,14 +486,28 @@
     "tema": "MotoGP S1",
     "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-xudyjd/motogp-media/motogp_s1.mp4",
     "texto": "MotoGP 2027: adiós a las motos de 1000 cc. Su récord, 368,6 km/h (Jorge Martín, Mugello 2026). Desde 2027, motos de 850 cc, y el último campeón de las 1000, Marc Márquez, se retira.\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#MotoGP #MotoGP2027 #motos #MarcMarquez #curiosidades",
-    "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-xudyjd/motogp-media/portada_motogp_s1.jpg"
+    "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-xudyjd/motogp-media/portada_motogp_s1.jpg",
+    "hecho": {
+      "cuando": "2026-12-29T05:04:58.233284+00:00",
+      "red": "instagram",
+      "id": "18104028515443361",
+      "url": "https://www.instagram.com/reel/DhhSItssOXp/",
+      "contenedor": "18090658745466161"
+    }
   },
   {
     "cuando": "2026-12-29T06:00:00+01:00",
     "red": "facebook",
     "tema": "MotoGP S1",
     "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-xudyjd/motogp-media/motogp_s1.mp4",
-    "texto": "MotoGP 2027: adiós a las motos de 1000 cc. Su récord, 368,6 km/h (Jorge Martín, Mugello 2026). Desde 2027, motos de 850 cc, y el último campeón de las 1000, Marc Márquez, se retira.\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#MotoGP #MotoGP2027 #motos #MarcMarquez #curiosidades"
+    "texto": "MotoGP 2027: adiós a las motos de 1000 cc. Su récord, 368,6 km/h (Jorge Martín, Mugello 2026). Desde 2027, motos de 850 cc, y el último campeón de las 1000, Marc Márquez, se retira.\n\n🎬 Vídeo completo en nuestro canal de YouTube: A Saber\n\n#MotoGP #MotoGP2027 #motos #MarcMarquez #curiosidades",
+    "hecho": {
+      "cuando": "2026-12-29T05:05:09.577163+00:00",
+      "red": "facebook",
+      "id": "1031831366141275",
+      "url": "https://www.facebook.com/reel/1031831366141275",
+      "programado": null
+    }
   },
   {
     "cuando": "2026-12-31T06:00:00+01:00",
