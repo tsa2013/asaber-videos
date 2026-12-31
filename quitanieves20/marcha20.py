@@ -15,8 +15,8 @@ def xh(y): return XH+y*TA           # borde de la hoja en esa y
 def terreno(t):
     X,Y=SU.x,SU.y; wx=X+VEL*t; n1,n2,n3=(muestrea(q,wx,Y+40,DX) for q in(TR,TRF,TG))
     z=.26+.022*n1+.009*n2+.010*n3
-    z+=np.clip(-Y-3.6,0,2.2)*.42*(1+.12*n1)+np.clip(-Y-7,0,60)*.10*(1+.25*n1)                    # talud derecho
-    z+=np.clip(Y-7.0,0,1.6)*.38*(1+.12*n1)+np.clip(Y-9,0,60)*.06*(1+.25*n1)                      # lado izquierdo
+    z+=np.clip(-Y-3.6,0,2.2)*.42*(1+.12*n1)+np.clip(-Y-7,0,60)*.10+np.clip((-Y-7)*.03,0,.16)*n1                    # talud derecho
+    z+=np.clip(Y-7.0,0,1.6)*.38*(1+.12*n1)+np.clip(Y-9,0,60)*.06+np.clip((Y-9)*.02,0,.14)*n1                      # lado izquierdo
     z-=.05*np.exp(-((Y-2.7)/.24)**2)+.05*np.exp(-((Y-4.4)/.24)**2)                                # rodadas viejas del otro carril
     dx=X-xh(Y); lado=np.minimum(MED-Y+.02*n2,Y+MED+.02*n2)                                        # >0 dentro del ancho de la hoja
     limpio=suave(-dx/.10+.5)*suave(lado/.07+.5)

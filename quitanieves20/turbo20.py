@@ -45,7 +45,7 @@ def terreno(t):
     ba=.10+.03*n1+.018*n2+.03*n3                                             # carril ya limpio
     m=suave((BORD+.10*n1+.03*n3-Y)/(.30)+.5); m=np.maximum(m,.30*suave((Y-5.8+.2*n1)/1.6+.5)); z=ba+(hondo-ba)*m
     fr=XF+.03*n3+.012*np.abs(n2)+.10*(1-np.clip(z/ALT,0,1))+.03*np.sin(Y*7+n1); dentro=suave((AN+.05-np.abs(Y)+.02*n2)/.05+.5); tr=suave((fr-X)/.07+.5)*dentro; res=.012+.012*n2+.01*n3; z=z*(1-tr)+res*tr
-    mo=dentro*np.exp(-np.clip(X-fr,0,9)/.5)*.10*n2; z+=np.where(X>fr,mo,0); SU.pon(wx,z); SU.o.location=(-VEL*t,0,0)
+    mo=dentro*np.exp(-np.clip(X-fr,0,9)/.5)*(.05+.022*n2+.02*n1); z+=np.where(X>fr,mo,0); SU.pon(wx,z); SU.o.location=(-VEL*t,0,0)
 paso=vacio('paso'); AB=abetos(); r_=np.random.default_rng(15)
 for i in range(46):
     lad=1 if i%3 else -1; y=(r_.uniform(11,30) if lad>0 else -r_.uniform(16,44)); s=r_.uniform(.8,1.6); o=enlaza(bpy.data.objects.new('ab',AB[i%3]),paso); o.location=(r_.uniform(-45,30),y,.8+abs(y)*.05); o.scale=(s,)*3; o.rotation_euler=(0,0,r_.uniform(0,6))
@@ -73,7 +73,7 @@ def particulas(t,f):
     Q=CO+CV*t; Q[:,0]=-14+(Q[:,0]+14)%32; Q[:,1]=-16+(Q[:,1]+16)%32; Q[:,2]%=10; q=(np.linalg.norm(Q-np.array(cam.location),axis=1)>1.8)&~((np.abs(Q[:,1])<1.5)&(Q[:,0]<5.2)&(Q[:,0]>-4.4)&(Q[:,2]<3.3)); G2.pon(Q[q],CR[q],CV[q])
 def mira(c,m): return (V(m)-V(c)).normalized().to_track_quat('-Z','Y').to_euler()
 S1=lambda t,n=1,p=0: math.sin(n*W_*t+p)
-CAMS={('turbo','H'):(21,3.2,lambda t:((14.6-.5*t/5,8.6-.5*t/5,2.15+.25*t/5),(1.2,-4.6,4.35),(4.8,0,1.2))),('turbo','V'):(20,3.2,lambda t:((12.6-.5*t/5,5.6-.4*t/5,2.0+.25*t/5),(3.3,-1.9,3.35),(4.8,0,1.2))),
+CAMS={('turbo','H'):(21,3.2,lambda t:((14.6-.5*t/5,8.6-.5*t/5,2.15+.25*t/5),(1.2,-4.6,4.35),(4.8,0,1.2))),('turbo','V'):(20,3.2,lambda t:((11.3-.5*t/5,4.5-.4*t/5,1.9+.25*t/5),(3.3,-1.75,3.2),(4.8,0,1.2))),
  ('cabezal','H'):(33,2.2,lambda t:((8.35+.12*S1(t),2.75+.2*S1(t,1,1.2),1.75+.08*S1(t,1,2)),(4.45,-.05,1.02),(4.9,.4,.8))),('cabezal','V'):(27,2.2,lambda t:((8.6+.12*S1(t),2.5+.2*S1(t,1,1.2),1.9+.08*S1(t,1,2)),(4.4,-.05,1.35),(4.9,.4,.8)))}
 lens,fst,CAM=CAMS[PL,FMT]; cam=render(a('--pct','100'),a('--samples','48'),*((1920,1080) if FMT=='H' else (1080,1920)),0,lens,fst)
 for s in(-1,1): foco((2.86,s*.42,3.44),(9,s*1.2,0),900,55,(1,.93,.82),.05,.5,cuerpo); foco((3.64,s*1.02,.84),(12,s*1.4,.2),200,50,(1,.94,.84),.05,.5,cuerpo)
