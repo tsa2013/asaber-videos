@@ -1,0 +1,16 @@
+espana|quitanieves
+espana2|quitanieves carretera España nieve
+hoja|snowplow truck plowing highway
+turbo|rotary snow blower truck road snow throwing
+turbo2|Schneefräse Strasse
+tren|rotary snowplow locomotive
+sicard|Sicard snow blower Montreal
+filomena|Filomena Madrid nieve calle
+filomena2|quitanieves Madrid enero 2021
+tateyama|Tateyama Yuki no Otani snow wall
+tateyama2|Tateyama snow removal bulldozer
+sal|road salt spreader truck winter
+silo|road salt storage dome
+escocia|Scotland gritter snow plough
+panel|autovía nieve España A-6
+cuchilla|snow plow blade cutting edge
