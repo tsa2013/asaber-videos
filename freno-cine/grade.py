@@ -6,4 +6,4 @@ a=1-(1-a)*(1-np.clip(g,0,1)); l=(a@[.2126,.7152,.0722])[...,None]
 a=a+(1-l)**2.2*np.array([-.030,-.004,.022])+l**1.4*np.array([.030,.008,-.035]); a=np.clip(a,0,1)
 a=a*.55+(a*a*(3-2*a))*.45; l=(a@[.2126,.7152,.0722])[...,None]; a=l+(a-l)*1.12
 y,x=np.mgrid[-1:1:h*1j,-1:1:w*1j]; a*=(1-.42*np.clip((x**2*.8+y**2*.75)-.25,0,1))[...,None]
-a+=np.random.default_rng(1).normal(0,.008,(h,w,1)); Image.fromarray((np.clip(a,0,1)*255).astype('u1')).save(sys.argv[2],quality=95)
+a+=np.random.default_rng(int(''.join(c for c in sys.argv[1].split('/')[-1] if c.isdigit()) or 1)).normal(0,.008,(h,w,1)); Image.fromarray((np.clip(a,0,1)*255).astype('u1')).save(sys.argv[2],quality=95)
