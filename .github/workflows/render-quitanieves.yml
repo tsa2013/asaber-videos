@@ -1,0 +1,50 @@
+name: Render quitanieves 2.0 (Blender)
+on:
+  push:
+    branches: [claude/project-thread-pc7jo1]
+    paths: ['quitanieves20/plan.json']
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      m: ${{ steps.p.outputs.m }}
+      s: ${{ steps.p.outputs.s }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          echo "m=$(jq -c '.trabajos' quitanieves20/plan.json)" >> $GITHUB_OUTPUT
+          echo "s=$(jq -r '.muestras' quitanieves20/plan.json)" >> $GITHUB_OUTPUT
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        t: ${{ fromJson(needs.plan.outputs.m) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: pip install -q bpy==5.3.1 numpy
+      - name: Texturas CC0 de Poly Haven
+        run: |
+          mkdir -p tex/abeto/textures; cd tex; B=https://dl.polyhaven.org/file/ph-assets; C="curl -fsS --retry 5 --retry-all-errors"
+          $C -o cielo.hdr $B/HDRIs/hdr/4k/snowy_hillside_4k.hdr
+          for a in snow_02 asphalt_snow asphalt_02; do for t in diff nor_gl disp; do $C -o ${a}_$t.jpg $B/Textures/jpg/2k/$a/${a}_${t}_2k.jpg; done; done
+          cd abeto; $C -O $B/Models/gltf/1k/fir_sapling_medium/fir_sapling_medium_1k.gltf; $C -O $B/Models/gltf/8k/fir_sapling_medium/fir_sapling_medium.bin
+          for p in branches twigs; do for t in nor_gl diff arm; do $C -o textures/fir_sapling_medium_${p}_${t}_1k.jpg $B/Models/jpg/1k/fir_sapling_medium/fir_sapling_medium_${p}_${t}_1k.jpg; done; done
+      - name: Renderizar
+        run: |
+          set -- ${{ matrix.t }}     # plano formato desde-hasta paso
+          python quitanieves20/escena20.py out/$1_$2 --plano $1 --fmt $2 --frames $3 --paso $4 --samples ${{ needs.plan.outputs.s }} --pct $(jq -r .pct quitanieves20/plan.json) --tex $PWD/tex 2>&1 | grep -E "^frame|Error|Traceback|File" | grep -v CUEW
+          ls out/*/*.png | wc -l; echo "N=q20-$(echo ${{ matrix.t }} | tr ' ' '_')" >> $GITHUB_ENV
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ env.N }}
+          path: out
+          retention-days: 7
