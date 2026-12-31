@@ -1,16 +1,10 @@
-espana|quitanieves
-sierra|quitanieves Sierra Nevada
-hoja|snowplow truck highway snow
-hoja2|Winterdienst Schneepflug Autobahn
-turbo|snow blower truck road
-turbo2|Schneefräse
-turbo3|fraise à neige route
-sicard|souffleuse à neige Sicard
-filomena2|Gran Via Madrid 2021-01-08
-tateyama|yukinoohtani
-tateyama2|Tateyama Kurobe snow wall
-tateyama3|雪の大谷
-sal|road salt spreader truck winter
-silo|salt storage road winter dome
-escocia|gritter Scotland
-trilla|threshing machine 1890s
+tateyama|Tateyama snow wall
+tateyama2|雪の大谷
+tateyama3|Yuki-no-Otani
+sicard|Sicard snowblower
+filomena2|quitanieves Filomena Madrid
+turbo|rotary snowplow road
+turbo3|snow blower clearing road
+hoja|snowplow highway
+escocia|gritter lorry
+bulldozer|Tateyama bulldozer snow
