@@ -544,14 +544,28 @@
     "tema": "MotoGP S3",
     "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-xudyjd/motogp-media/motogp_s3.mp4",
     "texto": "MotoGP 850 cc: en el primer test, el 1 de diciembre de 2026 en Valencia, Quartararo (Honda) marcó 1:29.271, casi un segundo y medio más lento que la pole de las 1000.\n\n#MotoGP #MotoGP2027 #Quartararo #Pirelli #motos",
-    "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-xudyjd/motogp-media/portada_motogp_s3.jpg"
+    "portada_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-xudyjd/motogp-media/portada_motogp_s3.jpg",
+    "hecho": {
+      "cuando": "2027-01-02T05:04:51.497362+00:00",
+      "red": "instagram",
+      "id": "18357260383283850",
+      "url": "https://www.instagram.com/reel/DhrlTbtyvgd/",
+      "contenedor": "18091616138466161"
+    }
   },
   {
     "cuando": "2027-01-02T06:00:00+01:00",
     "red": "facebook",
     "tema": "MotoGP S3",
     "video_url": "https://raw.githubusercontent.com/tsa2013/asaber-videos/claude/project-thread-xudyjd/motogp-media/motogp_s3.mp4",
-    "texto": "MotoGP 850 cc: en el primer test, el 1 de diciembre de 2026 en Valencia, Quartararo (Honda) marcó 1:29.271, casi un segundo y medio más lento que la pole de las 1000.\n\n#MotoGP #MotoGP2027 #Quartararo #Pirelli #motos"
+    "texto": "MotoGP 850 cc: en el primer test, el 1 de diciembre de 2026 en Valencia, Quartararo (Honda) marcó 1:29.271, casi un segundo y medio más lento que la pole de las 1000.\n\n#MotoGP #MotoGP2027 #Quartararo #Pirelli #motos",
+    "hecho": {
+      "cuando": "2027-01-02T05:04:58.106326+00:00",
+      "red": "facebook",
+      "id": "1756456846090292",
+      "url": "https://www.facebook.com/reel/1756456846090292",
+      "programado": null
+    }
   },
   {
     "cuando": "2027-01-05T06:00:00+01:00",
